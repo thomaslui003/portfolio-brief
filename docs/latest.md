@@ -1,59 +1,59 @@
-# Portfolio brief — 2026-11-30
+# Portfolio brief — 2026-12-01
 
 > Not investment advice. Research and decision-support only. Verify prices, filings, and news before acting.
 
-**Session:** US cash **open** (Mon post–Thanksgiving week). Marks as-of **2026-11-30** Yahoo; Qty/cost as-of **2026-08-02**. Premarket % table = **session % vs Fri Nov 27 close** (cash open ~09:30 ET). Money-flow table = last cash session **Fri Nov 27** (early close).
+**Session:** US cash **open** (Tue). Marks as-of **2026-12-01** Yahoo; Qty/cost as-of **2026-08-02**. Premarket % table = **session % vs Mon Nov 30 close** (cash open ~09:30 ET; refreshed ~10:07 ET post-ISM). Money-flow table = last cash session **Mon Nov 30**.
 
 ## Market regime (US + Asia/HK overnight)
 
-- **US open:** ES/NQ bid as AI/tech extends Fri rebound into month-end; Dec hike still ~fully priced after sticky Oct PCE; Fed blackout through Dec decision ([Yahoo live](https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html); [Reuters/Investing](https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288)).
-- **Asia/HK (Mon):** Nikkei **60,070.75 (+2.32%)**; HSI **22,902.43 (+0.92%)**; Kospi **5,221.17 (+6.21%)**; Shanghai **3,674.49 (+1.89%)** — chip/AI bid + Korea stabilization-fund support ([AFP](https://www.afp.com/en/asian-markets-extend-gains-tech-firms-build-recovery); [RTHK](https://news.rthk.hk/rthk/en/component/k2/1879788-20261130.htm)).
-- **Rates / vol / oil:** US10Y ~**4.94%**; VIX ~**23.7**; WTI ~**$85** (oil bid; ignore Brent roll noise) ([Yahoo ^TNX/^VIX/CL=F](https://finance.yahoo.com/)).
-- **Week path:** Fri **Nov payrolls** → UNH **AEP ends Dec 7** → **Dec 8 unlock + Dec 8–9 FOMC**; Huang congressional appearances keep AI beta live ([Yahoo live](https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html); [Fed calendars](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)).
+- **US open:** ES/NQ bid as AI/chip repair continues; Huang closed-door House Foreign Affairs testimony today / public Thu; Dec hike still ~fully priced into **Dec 8–9** ([Yahoo live](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html); [Reuters/Investing](https://www.investing.com/news/stock-market-news/wall-st-futures-gain-as-ai-stocks-extend-recovery-5057856)).
+- **Asia/HK (Tue):** Nikkei **60,355.85 (+0.47%)**; HSI **22,800.89 (−0.44%)**; Kospi **5,284.58 (+1.21%)**; Shanghai **3,653.22 (−0.58%)** — Japan/Korea tech bid vs HK/China profit-taking into chip-export scrutiny ([Yonhap Infomax](https://en.infomaxai.com/news/articleView.html?idxno=151115)).
+- **Rates / vol / oil:** US10Y ~**5.00%**; VIX ~**20.3**; WTI ~**$86** (oil bid) ([Yahoo ^TNX/^VIX/CL=F](https://finance.yahoo.com/)).
+- **Prints:** **ISM Nov Manufacturing PMI 55.4** (Oct **55.5**; cons. ~**55**); Prices **70.2** (from **75.2**); New Orders **56.9**; Employment **54.2** — still expanding, prices cooler but elevated ([Trading Economics / ISM](https://tradingeconomics.com/united-states/business-confidence); [PR Newswire via Google News](https://www.prnewswire.com/news/institute-for-supply-management/)).
 
 ## US premarket
 
-Cash open ~09:30 ET; table = **session % vs Fri close** (Yahoo continuous futures / equities). Book gaps: **TSLA** leads with NQ; **HSY/COST/LEN** soft vs risk-on; **SPCX** milder than TSLA despite merger chatter.
+Cash open; table = **session % vs Mon close** (Yahoo continuous futures / equities). Book gaps: **TSLA/SPCX** lead with NQ; **UNH/HSY/COST** soft vs risk-on; **LEN** mild red with builders.
 
 | Symbol | Name | Premarket % |
 |--------|------|-------------|
-| ES | S&P 500 futures | +0.36 |
-| NQ | Nasdaq 100 futures | +0.70 |
-| YM | Dow futures | +0.23 |
-| RTY | Russell 2000 futures | +0.29 |
-| UNH | UnitedHealth | +0.18 |
-| COST | Costco | -0.78 |
-| ODFL | Old Dominion | -0.11 |
-| TSLA | Tesla | +2.86 |
-| LEN | Lennar | -0.75 |
-| PG | Procter & Gamble | +0.08 |
-| HSY | Hershey | -1.95 |
-| SPCX | SPCX ETF | +0.95 |
+| ES | S&P 500 futures | +0.74 |
+| NQ | Nasdaq 100 futures | +1.09 |
+| YM | Dow futures | +0.22 |
+| RTY | Russell 2000 futures | +0.13 |
+| UNH | UnitedHealth | -0.94 |
+| COST | Costco | -0.44 |
+| ODFL | Old Dominion | -0.16 |
+| TSLA | Tesla | +1.11 |
+| LEN | Lennar | -0.41 |
+| PG | Procter & Gamble | -0.45 |
+| HSY | Hershey | -0.99 |
+| SPCX | SPCX ETF | +1.37 |
 
 ## Money flow / sector rotation
 
-Last cash session **Fri Nov 27** (Yahoo). Mon live XLK/theme bid not in the table.
+Last cash session **Mon Nov 30** (Yahoo). Tue live XLK/theme bid not in the table.
 
-- **Leaders (Fri):** **XLK (Technology) +2.80%**, **XLY (Consumer Discretionary) +2.11%**, **XLC (Communication Services) +1.99%**, **XLB (Materials) +1.84%**.
-- **Laggards (Fri):** **XLU (Utilities) +0.28%**, **XLV (Health Care) +0.28%**, **XLP (Consumer Staples) +0.41%**.
-- **~5-day:** **XLB +5.52%** / **XLC +4.59%** / **XLV +3.80%** lead; **XLK −0.34%** still the ~5D laggard despite Fri repair.
-- **Style (Fri):** **IWF (growth) +2.15%** / **IWM (small caps) +1.83%** / **IWD (value) +1.25%**.
+- **Leaders (Mon):** **XLC (Communication Services) +1.66%**, **XLK (Technology) +1.06%**, **XLE (Energy) +0.89%**, **XLI (Industrials) +0.84%**.
+- **Laggards (Mon):** **XLP (Consumer Staples) −1.59%**, **XLRE (Real Estate) −1.02%**, **XLB (Materials) −0.59%**, **XLF (Financials) −0.51%**.
+- **~5-day:** **XLC +9.23%** / **XLK +8.62%** / **XLB +7.24%** lead; **XLP +0.83%** the soft ~5D sleeve.
+- **Style (Mon):** **IWF (growth) +1.80%** / **IWM (small caps) −0.07%** / **IWD (value) −0.46%**.
 - **Fund flows:** No sourced ETF flow print — **price leadership only**.
-- **Book map:** Fri XLK/XLY repair helps TSLA sleeve on the tape; XLP soft-relative keeps COST/PG/HSY from leading; XLV quiet ≠ UNH Gate clear; XLRE soft-relative into LEN Review.
+- **Book map:** Mon XLK/XLY/XLI repair helps TSLA/ODFL sleeves on the tape; XLP soft-relative keeps COST/PG/HSY from leading; XLRE soft into LEN Review; XLV quiet ≠ UNH Gate clear.
 
 | ETF | Sector | 1D % | ~5D % |
 |-----|--------|------|-------|
-| XLY | Consumer Discretionary | +2.11 | +3.53 |
-| XLP | Consumer Staples | +0.41 | +3.14 |
-| XLE | Energy | +1.26 | +1.28 |
-| XLF | Financials | +1.15 | +2.84 |
-| XLV | Health Care | +0.28 | +3.80 |
-| XLI | Industrials | +1.60 | +2.60 |
-| XLB | Materials | +1.84 | +5.52 |
-| XLRE | Real Estate | +0.64 | +2.94 |
-| XLK | Technology | +2.80 | -0.34 |
-| XLU | Utilities | +0.28 | +1.67 |
-| XLC | Communication Services | +1.99 | +4.59 |
+| XLY | Consumer Discretionary | +0.27 | +6.96 |
+| XLP | Consumer Staples | -1.59 | +0.83 |
+| XLE | Energy | +0.89 | +2.83 |
+| XLF | Financials | -0.51 | +4.21 |
+| XLV | Health Care | -0.49 | +3.42 |
+| XLI | Industrials | +0.84 | +6.77 |
+| XLB | Materials | -0.59 | +7.24 |
+| XLRE | Real Estate | -1.02 | +2.90 |
+| XLK | Technology | +1.06 | +8.62 |
+| XLU | Utilities | -0.39 | +2.04 |
+| XLC | Communication Services | +1.66 | +9.23 |
 
 ## Valuation bands (fwd P/S house metric)
 
@@ -72,28 +72,29 @@ Method: spots/ranges from `valuation.md` (as-of 2026-08-19; trailing P/S proxy f
 
 ## Portfolio health (quant lens)
 
-- **Bands:** COST/UNH/TSLA ≈ **52.7%** (under soft top-3 **60%**); COST soft-max **22%** pressure (**21.0%**). Cyclical **~25.6%**, staples **~38.4%**, high-beta **~19.0%** (soft thematic **20%** pressure). No hard single-name breach. MV ≈ **$31,150**.
-- **Underwater vs cost:** LEN **−24.9%**, SPCX **−10.3%**, HSY **−1.1%** (TSLA green).
-- **Peer divergences:** **ODFL** lagged **XPO** on Fri (SAIA co-move); builders/managed-care/theme = co-moves. Mon HSY softer than MDLZ — input/elasticity tape, not a kill trip.
+- **Bands:** COST/UNH/TSLA ≈ **52.9%** (under soft top-3 **60%**); COST soft-max **22%** pressure (**20.8%**). Cyclical **~25.3%**, staples **~38.1%**, high-beta **~19.6%** (soft thematic **20%** pressure). No hard single-name breach. MV ≈ **$30,984**.
+- **Underwater vs cost:** LEN **−28.2%**, SPCX **−6.8%**, HSY **−3.0%** (TSLA green).
+- **Peer divergences:** **ODFL** lagged **XPO** on Mon (SAIA flatter co-move); builders co-soft (LEN with DHI/PHM/TOL); theme = TSLA/SPCX co-lead vs ARKX/UFO. Tue HSY softer than MDLZ — input/elasticity tape, not a kill trip.
 - **Average-down gate:** **Fails** for LEN/COST/TSLA/SPCX/ODFL/UNH. HSY valuation leg clears — still **no Consider** (soft size + cocoa Watch + Dec event stack).
 
 ## Leading indicators (book map)
 
+- **ISM Nov (printed):** PMI **55.4** / Prices **70.2** / New Orders **56.9** / Employment **54.2** — expansion intact; prices cooler vs Oct but still hot ([Trading Economics](https://tradingeconomics.com/united-states/business-confidence); [TE Prices](https://tradingeconomics.com/united-states/ism-manufacturing-prices)).
 - **Freddie (Nov 25):** 30y **7.21%** / 15y **6.54%** — next weekly print Thu Dec 4 ([Freddie Mac](https://www.freddiemac.com/pmms)).
-- **Dec path:** hike lean intact into **Dec 8–9**; Fri **Nov payrolls** is the last major labor print before FOMC ([Fed calendars](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm); [Investing FedWatch skim](https://www.investing.com/analysis/feds-december-rate-hike-is-priced-in-but-january-remains-uncertain-200692473)).
-- **UNH / Stars + CRUSH + suit:** AEP ends **Dec 7**; comments to **Jan 19, 2027**; Fairview motion still open ([HFSN](https://www.healthcarefinancenews.com/news/unitedhealthcare-sues-cms-over-star-ratings); [Federal Register CRUSH](https://www.federalregister.gov/documents/2026/11/19/2026-23461/medicare-medicaid-and-marketplace-programs-comprehensive-regulations-to-uncover-suspicious)).
-- **SPCX / Dec 8:** unlock ~**798M** coincides with **FOMC day 1**; TSLA/SPCX merger committees still negotiating exchange ratio ([Orbit Economics](https://orbiteconomics.com/spacex-lockup-schedule/); [Yahoo/WSJ skim](https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-edge-toward-biggest-111812447.html)).
-- **HSY / cocoa:** CC=F soft vs Fri (~**$5.2k** live) after late-Nov bid ([Yahoo CC=F](https://finance.yahoo.com/quote/CC%3DF/)).
-- **TSLA:** Q8 CBI still opaque; merger beta with SPCX elevated on weekend WSJ ([Yahoo](https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-edge-toward-biggest-111812447.html)).
+- **Dec path:** hike lean intact into **Dec 8–9**; Fri **Nov payrolls** last major labor print before FOMC ([Fed calendars](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)).
+- **UNH / Stars + CRUSH + suit:** AEP ends **Dec 7**; Leerink Stars-reform exposure sizing still live; comments to **Jan 19, 2027** ([Fierce Healthcare](https://www.fiercehealthcare.com/regulatory/unpacking-implications-cms-latest-proposed-medicare-advantage-changes); [HFSN](https://www.healthcarefinancenews.com/news/unitedhealthcare-sues-cms-over-star-ratings)).
+- **SPCX / Dec 8:** unlock ~**798M** coincides with **FOMC day 1**; merger committees still negotiating exchange ratio ([Orbit/StockCar unlock](https://www.stockcar.app/insights/spacex-lockup-schedule); [Fortune merger skim](https://fortune.com/2026/12/01/tesla-spacex-merger-elon-musk-premium/)).
+- **HSY / cocoa:** CC=F bounced from Mon washout (~**$5.3k** live after Mon ~**$5.1k**) ([Yahoo CC=F](https://finance.yahoo.com/quote/CC%3DF/)).
+- **TSLA:** Q8 CBI still opaque; Dec 3 shareholder meeting (retail voting program) ≠ deal clearance ([Fortune](https://fortune.com/2026/12/01/tesla-spacex-merger-elon-musk-premium/)).
 - **LEN:** rate/incentive stretch unchanged into Dec hike lean — P/E filter still blocks (see Freddie/PCE path).
 
 ## What needs attention today
 
-- **Event stack:** Fri payrolls → Dec 7 AEP end → Dec 8 unlock overlapping FOMC — Hold policy on size; Mon AI repair ≠ clearance.
-- **SPCX/TSLA** — merger headlines raise beta into unlock/FOMC; Gate Mid/High / n/a still fails.
-- **LEN Review** — soft vs risk-on; P/E filter + Dec hike lean intact.
+- **Event stack:** Fri payrolls → Dec 7 AEP end → Dec 8 unlock overlapping FOMC — Hold policy on size; Tue AI repair + firm ISM ≠ clearance.
+- **SPCX/TSLA** — merger headlines + Dec 3 meeting raise beta into unlock/FOMC; Gate Mid/High / n/a still fails.
+- **LEN Review** — Mon hard red with builders; P/E filter + Dec hike lean intact.
 - **UNH Watch** — policy stack binds through AEP end; Low P/S still fails Gate on size/thesis.
-- Quiet: COST/PG/ODFL co-moves; HSY soft with cocoa — Gate soft-size only.
+- Quiet: COST/PG co-moves; ODFL flat post-ISM (Mid P/S); HSY soft with cocoa — Gate soft-size only.
 
 ## Position ratings (dual lens)
 
@@ -101,9 +102,9 @@ Method: spots/ranges from `valuation.md` (as-of 2026-08-19; trailing P/S proxy f
 |--------|-------|-------------|-----|------------------|
 | UNH | Hold | Watch | Watch | Stars + CRUSH; AEP ends Dec 7 |
 | COST | Hold | Hold | Hold | Soft-max size; Mid/High |
-| ODFL | Hold | Hold | Hold | Mid P/S; Fri lag vs XPO |
+| ODFL | Hold | Hold | Hold | Mid P/S; ISM firm; XPO lag |
 | TSLA | Watch | Watch | Watch | Merger beta; Mid/High + Q8 |
-| LEN | Review | Review | Review | Soft vs risk-on; P/E blocks |
+| LEN | Review | Review | Review | Builders soft; P/E blocks |
 | PG | Hold | Hold | Hold | Staples ballast; quiet |
 | HSY | Watch | Watch | Watch | Cocoa Watch; Gate soft-size |
 | SPCX | Watch | Watch | Watch | Dec 8 unlock = FOMC day 1 |
@@ -111,41 +112,44 @@ Method: spots/ranges from `valuation.md` (as-of 2026-08-19; trailing P/S proxy f
 ## Position notes (fundamental lens)
 
 ### SPCX / TSLA — merger chatter ≠ Gate clear
-Weekend WSJ: committees still negotiating exchange ratio; unlock supply + FOMC day 1 still event-blind. Mid/High / n/a Gate fails. **No Consider.**
+Committees still negotiating; Dec 3 TSLA meeting / retail voting program is governance choreography, not a deal. Unlock supply + FOMC day 1 still event-blind. Mid/High / n/a Gate fails. **No Consider.**
 
 ### LEN — Review intact
-Builders soft on open while NQ bids; rate/incentive KPIs and P/E filter unchanged into Dec hike lean. **Hold policy** on size.
+Builders soft Mon while NQ bids; rate/incentive KPIs and P/E filter unchanged into Dec hike lean. **Hold policy** on size.
 
 ### UNH — policy Watch through AEP end
-No new kill-trip overnight; Low P/S still fails Gate on size + Stars/CRUSH/Fairview stack through Dec 7.
+Leerink Stars-reform sizing keeps policy risk elevated; Low P/S still fails Gate on size + Stars/CRUSH/Fairview stack through Dec 7.
 
-### HSY — cocoa cools vs Fri; Gate soft-size only
+### ODFL — ISM firm, Gate still Mid
+Nov PMI expansion + cooler Prices help freight tone but do not clear Mid P/S; Mon lag vs XPO intact.
+
+### HSY — cocoa bounce after Mon washout; Gate soft-size only
 Input Watch intact; underwater vs cost still not an add into Dec event week.
 
-**No material update:** COST / ODFL / PG (quiet co-moves; Mid bands).
+**No material update:** COST / PG (quiet staples co-moves; Mid bands).
 
 ## Portfolio recommendation (book-level)
 
-**[Hold policy]** through **Fri payrolls** into **Dec 7 AEP end / Dec 8 unlock / Dec 8–9 FOMC**, with **LEN Review** and **UNH/SPCX/TSLA Watches** still in force; no size tilt on Mon AI repair. Why: Asia/tech rebound and merger headlines repair high-beta tape but do not clear valuation Gates or overlapping Dec events (see valuation + KPI); COST soft-max and high-beta soft-band pressure argue against adds. Falsifier: unlock digested with sustained theme RS *and* cool follow-through that de-prices further hikes *and* LEN peer RS with fwd P/E not High — otherwise stance stays Hold policy / Watch. Sleeve tilt: none.
+**[Hold policy]** through **Fri payrolls** into **Dec 7 AEP end / Dec 8 unlock / Dec 8–9 FOMC**, with **LEN Review** and **UNH/SPCX/TSLA Watches** still in force; no size tilt on Tue AI repair or firm ISM. Why: XLK/theme rebound and merger headlines repair high-beta tape but do not clear valuation Gates or overlapping Dec events (see valuation + KPI); COST soft-max and high-beta soft-band pressure argue against adds. Falsifier: unlock digested with sustained theme RS *and* cool follow-through that de-prices further hikes *and* LEN peer RS with fwd P/E not High — otherwise stance stays Hold policy / Watch. Sleeve tilt: none.
 
 ## Ranked suggestions (max 3)
 
-1. **[Hold policy]** No size change into Fri payrolls and Dec 8–9 event week — Mon AI repair is not a signal. Evidence: Yahoo week path + Fed Dec calendar. Confidence: **High**. Falsifier: clear cool labor print that de-prices further hikes *and* sustained risk-on with book sleeves leading beyond a one-day repair.
+1. **[Hold policy]** No size change into Fri payrolls and Dec 8–9 event week — Tue AI repair and firm ISM are not Add signals. Evidence: Yahoo week path + Fed Dec calendar + ISM print. Confidence: **High**. Falsifier: clear cool labor print that de-prices further hikes *and* sustained risk-on with book sleeves leading beyond a one-day repair.
 
-2. **[Watch]** SPCX/TSLA through Dec 8 unlock overlapping FOMC day 1 — do not treat merger headlines as Add clearance. Evidence: lockup calendar + WSJ exchange-ratio open; Gate Mid/High / n/a. Confidence: **High**. Falsifier: unlock digested with sustained theme RS *and* (for TSLA) Q8 transparency that does not trip kill criteria.
+2. **[Watch]** SPCX/TSLA through Dec 8 unlock overlapping FOMC day 1 — do not treat merger headlines or Dec 3 meeting as Add clearance. Evidence: lockup calendar + Fortune/WSJ exchange-ratio open; Gate Mid/High / n/a. Confidence: **High**. Falsifier: unlock digested with sustained theme RS *and* (for TSLA) Q8 transparency that does not trip kill criteria.
 
-3. **[Review]** LEN thesis/size after soft open into Dec hike lean — Hold policy on builder flat. Evidence: KPI Freddie/PCE + valuation Gate. Confidence: **High**. Falsifier: sustained peer RS with P/E band not High *and* purchase demand turns on the next housing print.
+3. **[Review]** LEN thesis/size after Mon builder washout into Dec hike lean — Hold policy on builder flat. Evidence: KPI Freddie/PCE + valuation Gate. Confidence: **High**. Falsifier: sustained peer RS with P/E band not High *and* purchase demand turns on the next housing print.
 
 ## Explicit non-actions
 
-- Do not treat Mon Asia/tech rebound, TSLA merger headlines, or HSY Gate as Add clearance.
+- Do not treat Tue Asia/tech rebound, firm ISM, TSLA merger headlines, or HSY Gate as Add clearance.
 - Do not size-tilt COST near soft-max or high-beta near soft **20%** on XLK repair alone.
 
 ## Delta vs yesterday
 
-- **US full reopen** post–Black Friday early close; Asia chip rally extends (Kospi +6% lead).
-- **Money-flow window rolls to Fri Nov 27** — XLK/XLY lead; ~5D XLK still red.
-- **TSLA/SPCX merger headlines** elevate Watch; high-beta soft-band pressure rises to **~19%**; HSY slips underwater vs cost.
+- **ISM Nov printed 55.4** (Prices **70.2**) — ODFL tone firm, Gate still Mid.
+- **Money-flow window rolls to Mon Nov 30** — XLK/XLC lead; XLP/XLRE soft; ~5D XLK repaired to green.
+- **LEN drawdown deepens** vs cost; high-beta soft-band pressure ~**19.6%**; Huang testimony day keeps AI beta live.
 
 ## Open questions for next run
 
@@ -155,16 +159,18 @@ Input Watch intact; underwater vs cost still not an add into Dec event week.
 
 ## Sources
 
-- [Yahoo — Mon Nov 30 live session](https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html)
-- [Reuters via Investing — futures / AI steadier](https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288)
-- [AFP — Asia markets extend gains](https://www.afp.com/en/asian-markets-extend-gains-tech-firms-build-recovery)
-- [RTHK — Hang Seng closes higher](https://news.rthk.hk/rthk/en/component/k2/1879788-20261130.htm)
+- [Yahoo — Tue Dec 1 live session](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html)
+- [Reuters via Investing — futures / AI recovery](https://www.investing.com/news/stock-market-news/wall-st-futures-gain-as-ai-stocks-extend-recovery-5057856)
+- [Yonhap Infomax — Asia mixed Dec 1](https://en.infomaxai.com/news/articleView.html?idxno=151115)
+- [Trading Economics — ISM Manufacturing PMI 55.4](https://tradingeconomics.com/united-states/business-confidence)
+- [Trading Economics — ISM Prices 70.2](https://tradingeconomics.com/united-states/ism-manufacturing-prices)
+- [Trading Economics — ISM New Orders 56.9](https://tradingeconomics.com/united-states/ism-manufacturing-new-orders)
+- [Trading Economics — ISM Employment 54.2](https://tradingeconomics.com/united-states/ism-manufacturing-employment)
+- [PR Newswire — ISM org releases (Nov PMI headline)](https://www.prnewswire.com/news/institute-for-supply-management/)
 - [Fed — FOMC calendars (Dec 8–9)](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)
-- [Fed — December 2026 calendar](https://www.federalreserve.gov/newsevents/2026-december.htm)
-- [Investing — Dec hike priced; payrolls for January](https://www.investing.com/analysis/feds-december-rate-hike-is-priced-in-but-january-remains-uncertain-200692473)
 - [Freddie Mac — PMMS](https://www.freddiemac.com/pmms)
+- [Fierce Healthcare — CMS MA Stars reform implications](https://www.fiercehealthcare.com/regulatory/unpacking-implications-cms-latest-proposed-medicare-advantage-changes)
 - [Healthcare Finance News — UNH sues CMS over Stars](https://www.healthcarefinancenews.com/news/unitedhealthcare-sues-cms-over-star-ratings)
-- [Federal Register — CRUSH proposed rule](https://www.federalregister.gov/documents/2026/11/19/2026-23461/medicare-medicaid-and-marketplace-programs-comprehensive-regulations-to-uncover-suspicious)
-- [Orbit Economics — SPCX lockup Dec 8](https://orbiteconomics.com/spacex-lockup-schedule/)
-- [Yahoo — SpaceX/Tesla merger talks (WSJ skim)](https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-edge-toward-biggest-111812447.html)
+- [StockCar — SPCX lockup Dec 8](https://www.stockcar.app/insights/spacex-lockup-schedule)
+- [Fortune — Tesla/SpaceX merger process Dec 1](https://fortune.com/2026/12/01/tesla-spacex-merger-elon-musk-premium/)
 - [Yahoo Finance — sectors / cocoa / rates / holdings](https://finance.yahoo.com/)
