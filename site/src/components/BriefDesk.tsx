@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import type { Brief } from "@/lib/briefs";
 import type { CalendarEvent } from "@/lib/calendarEvents";
 import type { HoldingsSnapshot } from "@/lib/holdings";
+import type { RrgSnapshot } from "@/lib/rrg";
 import { BriefToc } from "./BriefToc";
 import { BookView } from "./BookView";
 import { DecisionView } from "./DecisionView";
@@ -23,6 +24,7 @@ type Props = {
   brief: Brief;
   holdings: HoldingsSnapshot;
   events: CalendarEvent[];
+  rrg?: RrgSnapshot | null;
   isArchive?: boolean;
   prevDate?: string | null;
   nextDate?: string | null;
@@ -40,6 +42,7 @@ export function BriefDesk({
   brief,
   holdings,
   events,
+  rrg = null,
   isArchive = false,
   prevDate = null,
   nextDate = null,
@@ -155,6 +158,7 @@ export function BriefDesk({
             asOf={brief.date}
             premarketTape={brief.premarketTape}
             sectorTape={brief.sectorTape}
+            rrg={rrg}
             regime={brief.regime}
             premarketNarrative={brief.premarketNarrative}
             flowsNarrative={brief.flowsNarrative}

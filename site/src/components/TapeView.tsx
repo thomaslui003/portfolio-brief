@@ -1,17 +1,19 @@
 "use client";
 
 import type { PremarketTapeRow } from "@/lib/premarketTape";
+import type { RrgSnapshot } from "@/lib/rrg";
 import type { SectorTapeRow } from "@/lib/sectorTape";
 import { stripMarkdownTables } from "@/lib/md";
 import { InlineMarkdown } from "./InlineMarkdown";
 import { MarkdownBody } from "./MarkdownBody";
 import { PremarketChart } from "./PremarketChart";
-import { SectorRotationChart } from "./SectorRotationChart";
+import { SectorRotationPanel } from "./SectorRotationPanel";
 
 type Props = {
   asOf: string;
   premarketTape: PremarketTapeRow[];
   sectorTape: SectorTapeRow[];
+  rrg?: RrgSnapshot | null;
   regime: string;
   premarketNarrative: string;
   flowsNarrative: string;
@@ -24,6 +26,7 @@ export function TapeView({
   asOf,
   premarketTape,
   sectorTape,
+  rrg = null,
   regime,
   premarketNarrative,
   flowsNarrative,
@@ -34,6 +37,15 @@ export function TapeView({
   return (
     <div className="desk-grid">
       <div className="desk-grid__main">
+        {sectorTape.length > 0 || rrg ? (
+          <SectorRotationPanel
+            rows={sectorTape}
+            rrg={rrg}
+            asOf={asOf}
+            onSelectTicker={onSelectTicker}
+          />
+        ) : null}
+
         {premarketTape.length > 0 ? (
           <PremarketChart
             rows={premarketTape}
@@ -47,10 +59,6 @@ export function TapeView({
             </p>
           </section>
         )}
-
-        {sectorTape.length > 0 ? (
-          <SectorRotationChart rows={sectorTape} asOf={asOf} />
-        ) : null}
 
         {regime ? (
           <section className="panel" aria-labelledby="regime-heading">
@@ -110,7 +118,7 @@ export function TapeView({
           <section className="panel panel--rail" aria-labelledby="flow-note">
             <header className="panel__head">
               <h2 id="flow-note">Flow narrative</h2>
-              <p className="panel__meta">Sector table is charted at left</p>
+              <p className="panel__meta">Sector map &amp; bars at left</p>
             </header>
             <MarkdownBody content={stripMarkdownTables(flowsNarrative)} hideH1 />
           </section>

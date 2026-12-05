@@ -7,7 +7,7 @@ import {
   getBriefBySlug,
   listBriefDates,
 } from "@/lib/briefs";
-import { getHoldings, getUpcomingEvents } from "@/lib/loadBook";
+import { getHoldings, getRrgSnapshot, getUpcomingEvents } from "@/lib/loadBook";
 
 type Props = { params: Promise<{ date: string }> };
 
@@ -27,6 +27,7 @@ export default async function ArchiveDatePage({ params }: Props) {
   if (!brief) notFound();
   const holdings = getHoldings();
   const events = getUpcomingEvents(brief.date);
+  const rrg = getRrgSnapshot(brief.date);
   const adjacent = getAdjacentBriefDates(brief.date);
 
   return (
@@ -38,6 +39,7 @@ export default async function ArchiveDatePage({ params }: Props) {
           brief={brief}
           holdings={holdings}
           events={events}
+          rrg={rrg}
           isArchive
           prevDate={adjacent.prev}
           nextDate={adjacent.next}

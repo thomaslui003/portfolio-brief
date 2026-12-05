@@ -24,6 +24,10 @@ jobs:
         continue-on-error: true
         run: python3 scripts/refresh-holdings.py
 
+      - name: Refresh sector RRG closes from Yahoo
+        continue-on-error: true
+        run: python3 scripts/refresh-sector-rrg.py
+
       - name: Setup Node
         uses: actions/setup-node@v4
         with:

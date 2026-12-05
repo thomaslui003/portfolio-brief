@@ -2,6 +2,37 @@ import fs from "node:fs";
 import path from "node:path";
 import { parseCalendarMarkdown, type CalendarEvent } from "./calendarEvents";
 import { parseHoldingsMarkdown, type HoldingsSnapshot } from "./holdings";
+import {
+  computeRrgSnapshot,
+  type RawRrgDataset,
+  type RrgSnapshot,
+} from "./rrg";
+
+let cachedRrgDataset: RawRrgDataset | null | undefined;
+
+function loadRrgDataset(): RawRrgDataset | null {
+  if (cachedRrgDataset !== undefined) return cachedRrgDataset;
+  const file = path.join(process.cwd(), "..", "data", "sector-rrg.json");
+  if (!fs.existsSync(file)) {
+    cachedRrgDataset = null;
+    return null;
+  }
+  try {
+    cachedRrgDataset = JSON.parse(
+      fs.readFileSync(file, "utf8"),
+    ) as RawRrgDataset;
+    return cachedRrgDataset;
+  } catch {
+    cachedRrgDataset = null;
+    return null;
+  }
+}
+
+export function getRrgSnapshot(asOf: string): RrgSnapshot | null {
+  const raw = loadRrgDataset();
+  if (!raw) return null;
+  return computeRrgSnapshot(raw, asOf);
+}
 
 export function getHoldings(): HoldingsSnapshot {
   const file = path.join(process.cwd(), "..", "holdings.md");

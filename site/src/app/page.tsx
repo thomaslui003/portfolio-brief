@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { BriefDesk } from "@/components/BriefDesk";
 import { SiteFooter, SiteHeader } from "@/components/SiteChrome";
 import { getAdjacentBriefDates, getLatestBrief } from "@/lib/briefs";
-import { getHoldings, getUpcomingEvents } from "@/lib/loadBook";
+import { getHoldings, getRrgSnapshot, getUpcomingEvents } from "@/lib/loadBook";
 
 export const metadata: Metadata = {
   title: "Latest",
@@ -11,7 +11,9 @@ export const metadata: Metadata = {
 export default function HomePage() {
   const brief = getLatestBrief();
   const holdings = getHoldings();
-  const events = getUpcomingEvents(brief?.date ?? "2026-08-13");
+  const date = brief?.date ?? "2026-08-13";
+  const events = getUpcomingEvents(date);
+  const rrg = brief ? getRrgSnapshot(brief.date) : null;
   const adjacent = brief ? getAdjacentBriefDates(brief.date) : { prev: null, next: null };
 
   return (
@@ -24,6 +26,7 @@ export default function HomePage() {
             brief={brief}
             holdings={holdings}
             events={events}
+            rrg={rrg}
             prevDate={adjacent.prev}
             nextDate={adjacent.next}
           />

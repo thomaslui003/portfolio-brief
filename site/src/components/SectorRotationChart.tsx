@@ -15,10 +15,12 @@ const BOOK_SLEEVE_BY_ETF: Record<string, string> = {
 type Props = {
   rows: SectorTapeRow[];
   asOf?: string;
+  /** When embedded inside SectorRotationPanel, omit outer card border & heading. */
+  embedded?: boolean;
 };
 
 /** Horizontal diverging bar chart for sector SPDR 1D (and optional ~5D) moves. */
-export function SectorRotationChart({ rows, asOf }: Props) {
+export function SectorRotationChart({ rows, asOf, embedded = false }: Props) {
   const [sortBy, setSortBy] = useState<"1d" | "5d">("1d");
 
   if (!rows.length) return null;
@@ -39,15 +41,22 @@ export function SectorRotationChart({ rows, asOf }: Props) {
     return b.dayPct - a.dayPct;
   });
 
-  return (
-    <section className="rotation" aria-labelledby="rotation-heading">
-      <div className="rotation__head panel__head--row">
-        <div>
-          <h2 id="rotation-heading">Sector rotation</h2>
-          <p className="rotation__meta">
-            SPDR Select Sector · 1D{hasFive ? " vs ~5D" : ""}
-            {asOf ? ` · as of ${asOf}` : ""} · price leadership (not fund flows)
-          </p>
+  const inner = (
+    <>
+      <div className="rotation__bar-controls">
+        <div className="rotation__legend" aria-hidden="true">
+          <span>
+            <span className="rotation__swatch rotation__swatch--up" /> 1D gain
+          </span>
+          <span>
+            <span className="rotation__swatch rotation__swatch--down" /> 1D loss
+          </span>
+          {hasFive ? (
+            <span>
+              <span className="rotation__swatch rotation__swatch--five" /> ~5D move
+            </span>
+          ) : null}
+          <span className="rotation__legend-book">· Book sleeves tagged</span>
         </div>
 
         {hasFive ? (
@@ -57,32 +66,17 @@ export function SectorRotationChart({ rows, asOf }: Props) {
               className={`sort-pill${sortBy === "1d" ? " is-active" : ""}`}
               onClick={() => setSortBy("1d")}
             >
-              1D
+              Sort 1D
             </button>
             <button
               type="button"
               className={`sort-pill${sortBy === "5d" ? " is-active" : ""}`}
               onClick={() => setSortBy("5d")}
             >
-              ~5D
+              Sort ~5D
             </button>
           </div>
         ) : null}
-      </div>
-
-      <div className="rotation__legend" aria-hidden="true">
-        <span>
-          <span className="rotation__swatch rotation__swatch--up" /> 1D gain
-        </span>
-        <span>
-          <span className="rotation__swatch rotation__swatch--down" /> 1D loss
-        </span>
-        {hasFive ? (
-          <span>
-            <span className="rotation__swatch rotation__swatch--five" /> ~5D move
-          </span>
-        ) : null}
-        <span className="rotation__legend-book">· Book sleeves tagged</span>
       </div>
 
       <ul className="rotation__list">
@@ -151,6 +145,21 @@ export function SectorRotationChart({ rows, asOf }: Props) {
           );
         })}
       </ul>
+    </>
+  );
+
+  if (embedded) return inner;
+
+  return (
+    <section className="rotation" aria-labelledby="rotation-heading">
+      <div className="rotation__head">
+        <h2 id="rotation-heading">Sector rotation</h2>
+        <p className="rotation__meta">
+          SPDR Select Sector · 1D{hasFive ? " vs ~5D" : ""}
+          {asOf ? ` · as of ${asOf}` : ""} · price leadership (not fund flows)
+        </p>
+      </div>
+      {inner}
     </section>
   );
 }
