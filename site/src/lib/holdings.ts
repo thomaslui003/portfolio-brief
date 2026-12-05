@@ -9,6 +9,8 @@ export type Holding = {
   mv: number | null;
   weight: number | null;
   pnlPct: number | null;
+  pnlDollar: number | null;
+  costBasis: number | null;
   tags: string[];
   thesis: string;
   kill: string;
@@ -20,6 +22,9 @@ export type HoldingsSnapshot = {
   marksAsOf: string | null;
   qtyCostAsOf: string | null;
   totalMv: number | null;
+  totalCostBasis: number | null;
+  totalPnlDollar: number | null;
+  totalPnlPct: number | null;
   currency: string;
   positions: Holding[];
 };
@@ -29,32 +34,52 @@ export type Cluster = {
   name: string;
   tickers: string[];
   weight: number;
+  softLimit: number | null;
   note: string;
 };
 
-const CLUSTERS: { id: string; name: string; tickers: string[]; note: string }[] = [
+/** Policy limits from rules.md */
+export const POLICY_LIMITS = {
+  singleNameSoft: 22,
+  singleNameHard: 25,
+  topThreeSoft: 60,
+  cyclicalSoft: 35,
+  highBetaSoft: 20,
+} as const;
+
+const CLUSTERS: {
+  id: string;
+  name: string;
+  tickers: string[];
+  softLimit: number | null;
+  note: string;
+}[] = [
   {
     id: "core",
     name: "Core compounders",
     tickers: ["UNH", "COST", "ODFL"],
-    note: "Largest weights — concentration risk",
+    softLimit: POLICY_LIMITS.topThreeSoft,
+    note: "Largest long-term compounders — overlaps staples & cyclical",
   },
   {
     id: "cyclical",
     name: "Cyclical",
     tickers: ["ODFL", "LEN"],
-    note: "Freight + housing / rates",
+    softLimit: POLICY_LIMITS.cyclicalSoft,
+    note: "Freight + housing / rates sensitivity",
   },
   {
     id: "staples",
     name: "Staples ballast",
     tickers: ["COST", "PG", "HSY"],
-    note: "Defensive sleeve",
+    softLimit: null,
+    note: "Defensive sleeve — watch valuation & cocoa",
   },
   {
     id: "highbeta",
     name: "High-beta / theme",
     tickers: ["TSLA", "SPCX"],
+    softLimit: POLICY_LIMITS.highBetaSoft,
     note: "Narrative and multiple risk",
   },
 ];
@@ -72,10 +97,8 @@ export function parseHoldingsMarkdown(md: string): HoldingsSnapshot {
     /\*\*Qty\/cost as-of:\*\*\s*([0-9]{4}-[0-9]{2}-[0-9]{2})/.exec(md)?.[1] ??
     null;
   const asOf = marksAsOf;
-  const totalRaw =
-    /Total MV[^\d]*([\d,]+(?:\.\d+)?)/i.exec(md)?.[1] ??
-    null;
-  const totalMv = totalRaw ? parseMoney(totalRaw) : null;
+  const totalRaw = /Total MV[^\d]*([\d,]+(?:\.\d+)?)/i.exec(md)?.[1] ?? null;
+  const parsedTotalMv = totalRaw ? parseMoney(totalRaw) : null;
 
   const positions: Holding[] = [];
   for (const line of md.split("\n")) {
@@ -89,15 +112,32 @@ export function parseHoldingsMarkdown(md: string): HoldingsSnapshot {
     if (!/^[A-Z.]{1,6}$/.test(ticker) || ticker === "TICKER") continue;
     if (/^[-:]+$/.test(cells[1])) continue;
 
+    const qty = parseMoney(cells[2]);
+    const price = parseMoney(cells[3]);
+    const cost = parseMoney(cells[4]);
+    const mv = parseMoney(cells[5]);
+    const weight = parseSignedPct(cells[6]);
+    const pnlPct = parseSignedPct(cells[7]);
+
+    const costBasis = qty != null && cost != null ? qty * cost : null;
+    const pnlDollar =
+      mv != null && costBasis != null
+        ? mv - costBasis
+        : qty != null && price != null && cost != null
+          ? (price - cost) * qty
+          : null;
+
     positions.push({
       ticker,
       name: cell(cells[1]),
-      qty: parseMoney(cells[2]),
-      price: parseMoney(cells[3]),
-      cost: parseMoney(cells[4]),
-      mv: parseMoney(cells[5]),
-      weight: parseSignedPct(cells[6]),
-      pnlPct: parseSignedPct(cells[7]),
+      qty,
+      price,
+      cost,
+      mv,
+      weight,
+      pnlPct,
+      pnlDollar,
+      costBasis,
       tags: cell(cells[8])
         .split(",")
         .map((t) => t.trim())
@@ -107,14 +147,35 @@ export function parseHoldingsMarkdown(md: string): HoldingsSnapshot {
     });
   }
 
+  const sumMv = positions.reduce((s, p) => s + (p.mv ?? 0), 0);
+  const sumCost = positions.reduce((s, p) => s + (p.costBasis ?? 0), 0);
+  const totalMv = parsedTotalMv ?? (sumMv > 0 ? sumMv : null);
+  const totalCostBasis = sumCost > 0 ? sumCost : null;
+  const totalPnlDollar =
+    sumMv > 0 && totalCostBasis != null ? sumMv - totalCostBasis : null;
+  const totalPnlPct =
+    totalPnlDollar != null && totalCostBasis && totalCostBasis > 0
+      ? (totalPnlDollar / totalCostBasis) * 100
+      : null;
+
   return {
     asOf,
     marksAsOf,
     qtyCostAsOf,
     totalMv,
+    totalCostBasis,
+    totalPnlDollar,
+    totalPnlPct,
     currency: "USD",
     positions,
   };
+}
+
+/** Return top N positions strictly sorted by portfolio weight descending. */
+export function topPositions(snapshot: HoldingsSnapshot, n = 3): Holding[] {
+  return [...snapshot.positions]
+    .sort((a, b) => (b.weight ?? 0) - (a.weight ?? 0))
+    .slice(0, n);
 }
 
 export function clustersFor(snapshot: HoldingsSnapshot): Cluster[] {
@@ -126,5 +187,7 @@ export function clustersFor(snapshot: HoldingsSnapshot): Cluster[] {
 }
 
 export function underwater(snapshot: HoldingsSnapshot): Holding[] {
-  return snapshot.positions.filter((p) => p.pnlPct != null && p.pnlPct < 0);
+  return [...snapshot.positions]
+    .filter((p) => p.pnlPct != null && p.pnlPct < 0)
+    .sort((a, b) => (a.pnlPct ?? 0) - (b.pnlPct ?? 0));
 }

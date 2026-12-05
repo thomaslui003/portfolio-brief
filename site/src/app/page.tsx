@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { BriefDesk } from "@/components/BriefDesk";
-import { DeskHero } from "@/components/DeskHero";
 import { SiteFooter, SiteHeader } from "@/components/SiteChrome";
-import { getLatestBrief } from "@/lib/briefs";
+import { getAdjacentBriefDates, getLatestBrief } from "@/lib/briefs";
 import { getHoldings, getUpcomingEvents } from "@/lib/loadBook";
 
 export const metadata: Metadata = {
@@ -13,16 +12,21 @@ export default function HomePage() {
   const brief = getLatestBrief();
   const holdings = getHoldings();
   const events = getUpcomingEvents(brief?.date ?? "2026-08-13");
+  const adjacent = brief ? getAdjacentBriefDates(brief.date) : { prev: null, next: null };
 
   return (
     <>
       <SiteHeader active="latest" />
       <main className="shell">
         {brief ? (
-          <>
-            <DeskHero kicker="Daily dual-analyst desk" brief={brief} holdings={holdings} />
-            <BriefDesk brief={brief} holdings={holdings} events={events} />
-          </>
+          <BriefDesk
+            kicker="Daily dual-analyst desk"
+            brief={brief}
+            holdings={holdings}
+            events={events}
+            prevDate={adjacent.prev}
+            nextDate={adjacent.next}
+          />
         ) : (
           <>
             <section className="hero">

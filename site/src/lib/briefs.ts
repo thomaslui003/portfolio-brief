@@ -1,7 +1,20 @@
 import fs from "node:fs";
 import path from "node:path";
-import { extractAttention, extractBookMap, extractDelta, extractFlowsNarrative, extractHealth, extractKpis, extractNonActions, extractPremarketNarrative, extractQuestions, extractRegime, type AttentionItem } from "@/lib/attention";
+import {
+  extractAttention,
+  extractBookMap,
+  extractDelta,
+  extractFlowsNarrative,
+  extractHealth,
+  extractKpis,
+  extractNonActions,
+  extractPremarketNarrative,
+  extractQuestions,
+  extractRegime,
+  type AttentionItem,
+} from "@/lib/attention";
 import { extractBookStance, type BookStance } from "@/lib/bookStance";
+import { cleanInlineMarkdown, truncateAtWord } from "@/lib/md";
 import { extractPositionNotes, type PositionNote } from "@/lib/positionNotes";
 import { extractPremarketTape, type PremarketTapeRow } from "@/lib/premarketTape";
 import {
@@ -11,12 +24,18 @@ import {
 import { extractSectorTape, type SectorTapeRow } from "@/lib/sectorTape";
 import { slugify } from "@/lib/slugify";
 import { extractSuggestions, type Suggestion } from "@/lib/suggestions";
+import {
+  extractValuationBands,
+  type ValuationBandRow,
+} from "@/lib/valuationBands";
 
 export type BriefMeta = {
   slug: string;
   date: string;
   title: string;
   summary: string;
+  stanceVerb: string | null;
+  watchCount: number;
 };
 
 export type BriefSection = {
@@ -31,10 +50,12 @@ export type Brief = BriefMeta & {
   premarketTape: PremarketTapeRow[];
   bookStance: BookStance | null;
   positionRatings: PositionRatingRow[];
+  valuationBands: ValuationBandRow[];
+  valuationMethod: string | null;
   attention: AttentionItem[];
   suggestions: Suggestion[];
   nonActions: string[];
-  delta: string;
+  delta: string[];
   questions: string[];
   kpis: string[];
   health: string[];
@@ -54,18 +75,22 @@ function extractTitle(md: string, fallback: string): string {
   return h1 ? h1[1].trim() : fallback;
 }
 
-function extractSummary(md: string): string {
-  const stance = extractBookStance(md);
+function extractSummary(md: string, stance: BookStance | null): string {
   if (stance) {
-    return `${stance.verb}: ${stance.body}`.slice(0, 160);
+    return truncateAtWord(cleanInlineMarkdown(stance.body), 165);
   }
   const attention = extractAttention(md);
-  if (attention[0]) return attention[0].text.slice(0, 160);
+  if (attention[0]) {
+    return truncateAtWord(cleanInlineMarkdown(attention[0].text), 165);
+  }
   const lines = md
     .split("\n")
     .map((l) => l.trim())
     .filter((l) => l && !l.startsWith("#") && !l.startsWith(">") && !l.startsWith("|"));
-  return (lines[0] ?? "Daily dual-analyst portfolio brief").replace(/\*\*/g, "").slice(0, 160);
+  return truncateAtWord(
+    cleanInlineMarkdown(lines[0] ?? "Daily dual-analyst portfolio brief"),
+    165,
+  );
 }
 
 /** H2 outline for jump nav (skips empty labels). */
@@ -99,6 +124,19 @@ export function listBriefDates(): string[] {
     .reverse();
 }
 
+export function getAdjacentBriefDates(date: string): {
+  prev: string | null;
+  next: string | null;
+} {
+  const dates = listBriefDates(); // newest first
+  const idx = dates.indexOf(date);
+  if (idx === -1) return { prev: null, next: null };
+  return {
+    prev: idx + 1 < dates.length ? dates[idx + 1] : null,
+    next: idx > 0 ? dates[idx - 1] : null,
+  };
+}
+
 export function getBriefBySlug(slug: string): Brief | null {
   const file =
     slug === "latest"
@@ -108,18 +146,28 @@ export function getBriefBySlug(slug: string): Brief | null {
   if (!fs.existsSync(file)) return null;
   const content = fs.readFileSync(file, "utf8");
   const date = slug === "latest" ? listBriefDates()[0] ?? "latest" : slug;
+  const bookStance = extractBookStance(content);
+  const positionRatings = extractPositionRatings(content);
+  const valuation = extractValuationBands(content);
+  const watchCount = positionRatings.filter((r) =>
+    /watch|review/i.test(r.net),
+  ).length;
 
   return {
     slug,
     date,
     title: extractTitle(content, `Portfolio brief — ${date}`),
-    summary: extractSummary(content),
+    summary: extractSummary(content, bookStance),
+    stanceVerb: bookStance?.verb ?? null,
+    watchCount,
     content,
     sections: extractSections(content),
     sectorTape: extractSectorTape(content),
     premarketTape: extractPremarketTape(content),
-    bookStance: extractBookStance(content),
-    positionRatings: extractPositionRatings(content),
+    bookStance,
+    positionRatings,
+    valuationBands: valuation.rows,
+    valuationMethod: valuation.method,
     attention: extractAttention(content),
     suggestions: extractSuggestions(content),
     nonActions: extractNonActions(content),
@@ -151,6 +199,8 @@ export function listArchive(): BriefMeta[] {
       date: brief.date,
       title: brief.title,
       summary: brief.summary,
+      stanceVerb: brief.stanceVerb,
+      watchCount: brief.watchCount,
     };
   });
 }

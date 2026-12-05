@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { ArchiveBrowser } from "@/components/ArchiveBrowser";
 import { SiteFooter, SiteHeader } from "@/components/SiteChrome";
 import { listArchive } from "@/lib/briefs";
 
@@ -19,28 +19,16 @@ export default function ArchivePage() {
           <h1>Brief archive</h1>
           <p className="hero__meta">
             {items.length} dated report{items.length === 1 ? "" : "s"} · source{" "}
-            <code>reports/</code>
+            <code className="inline-code">reports/</code>
           </p>
         </section>
-        <section className="panel">
-          {items.length === 0 ? (
+        {items.length === 0 ? (
+          <section className="panel">
             <p className="empty">No dated reports yet.</p>
-          ) : (
-            <ul className="archive-list">
-              {items.map((item) => (
-                <li key={item.slug}>
-                  <Link href={`/archive/${item.slug}/`} className="archive-card">
-                    <div className="archive-card__date">{item.date}</div>
-                    <div>
-                      <div className="archive-card__title">{item.title}</div>
-                      <p className="archive-card__summary">{item.summary}</p>
-                    </div>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          )}
-        </section>
+          </section>
+        ) : (
+          <ArchiveBrowser items={items} />
+        )}
       </main>
       <SiteFooter />
     </>

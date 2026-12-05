@@ -9,9 +9,10 @@ export function SiteHeader({ active }: { active: "latest" | "archive" }) {
       <div className="site-header__inner">
         <div className="brand-block">
           <Link href="/" className="brand">
+            <span className="brand__mark" aria-hidden="true" />
             Portfolio Brief
           </Link>
-          <p className="brand-tag">Research desk · five perspectives</p>
+          <p className="brand-tag">Dual-analyst research desk</p>
         </div>
         <div className="header-actions">
           <nav className="nav" aria-label="Primary">
@@ -36,10 +37,15 @@ export function SiteFooter() {
   return (
     <footer className="site-footer">
       <div className="site-footer__rule" />
-      <p>
-        Confidential research support · Not investment advice · Verify all
-        sources before acting
-      </p>
+      <div className="site-footer__inner">
+        <p>
+          Confidential research support · Not investment advice · Verify all prices,
+          filings, and news before acting
+        </p>
+        <p className="site-footer__keys" aria-hidden="true">
+          Shortcuts: <kbd>1</kbd>–<kbd>5</kbd> views
+        </p>
+      </div>
     </footer>
   );
 }

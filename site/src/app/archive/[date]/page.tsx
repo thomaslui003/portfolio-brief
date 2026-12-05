@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { BriefDesk } from "@/components/BriefDesk";
-import { DeskHero } from "@/components/DeskHero";
 import { SiteFooter, SiteHeader } from "@/components/SiteChrome";
-import { getBriefBySlug, listBriefDates } from "@/lib/briefs";
+import {
+  getAdjacentBriefDates,
+  getBriefBySlug,
+  listBriefDates,
+} from "@/lib/briefs";
 import { getHoldings, getUpcomingEvents } from "@/lib/loadBook";
 
 type Props = { params: Promise<{ date: string }> };
@@ -24,13 +27,21 @@ export default async function ArchiveDatePage({ params }: Props) {
   if (!brief) notFound();
   const holdings = getHoldings();
   const events = getUpcomingEvents(brief.date);
+  const adjacent = getAdjacentBriefDates(brief.date);
 
   return (
     <>
       <SiteHeader active="archive" />
       <main className="shell">
-        <DeskHero kicker="Archived note" brief={brief} holdings={holdings} />
-        <BriefDesk brief={brief} holdings={holdings} events={events} />
+        <BriefDesk
+          kicker="Archived note"
+          brief={brief}
+          holdings={holdings}
+          events={events}
+          isArchive
+          prevDate={adjacent.prev}
+          nextDate={adjacent.next}
+        />
       </main>
       <SiteFooter />
     </>

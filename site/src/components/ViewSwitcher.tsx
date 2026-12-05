@@ -1,11 +1,11 @@
 "use client";
 
 export const DESK_VIEWS = [
-  { id: "decision", label: "Decision", hint: "Stance, attention, actions" },
-  { id: "book", label: "Book", hint: "Weights, P&L, clusters" },
-  { id: "tape", label: "Tape", hint: "Premarket and sector rotation" },
-  { id: "names", label: "Names", hint: "Thesis and dual-lens ratings" },
-  { id: "note", label: "Note", hint: "Full source brief" },
+  { id: "decision", key: "1", label: "Decision", hint: "Stance, attention, actions" },
+  { id: "book", key: "2", label: "Book", hint: "Weights, valuation, clusters" },
+  { id: "tape", key: "3", label: "Tape", hint: "Premarket, rotation, KPIs" },
+  { id: "names", key: "4", label: "Names", hint: "Thesis, ratings, gates" },
+  { id: "note", key: "5", label: "Note", hint: "Full source brief" },
 ] as const;
 
 export type DeskViewId = (typeof DESK_VIEWS)[number]["id"];
@@ -21,20 +21,35 @@ type Props = {
 
 export function ViewSwitcher({ active, onChange }: Props) {
   return (
-    <nav className="view-switch" aria-label="Desk perspectives">
-      {DESK_VIEWS.map((v) => (
-        <button
-          key={v.id}
-          type="button"
-          className={active === v.id ? "is-active" : undefined}
-          aria-current={active === v.id ? "page" : undefined}
-          title={v.hint}
-          onClick={() => onChange(v.id)}
-        >
-          <span className="view-switch__label">{v.label}</span>
-          <span className="view-switch__hint">{v.hint}</span>
-        </button>
-      ))}
-    </nav>
+    <div className="view-switch-wrap">
+      <div
+        className="view-switch"
+        role="tablist"
+        aria-label="Desk perspectives"
+      >
+        {DESK_VIEWS.map((v) => {
+          const isActive = active === v.id;
+          return (
+            <button
+              key={v.id}
+              type="button"
+              role="tab"
+              aria-selected={isActive}
+              className={isActive ? "is-active" : undefined}
+              title={`${v.hint} (Shortcut: ${v.key})`}
+              onClick={() => onChange(v.id)}
+            >
+              <span className="view-switch__top">
+                <span className="view-switch__label">{v.label}</span>
+                <kbd className="view-switch__key" aria-hidden="true">
+                  {v.key}
+                </kbd>
+              </span>
+              <span className="view-switch__hint">{v.hint}</span>
+            </button>
+          );
+        })}
+      </div>
+    </div>
   );
 }

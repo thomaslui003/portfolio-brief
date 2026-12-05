@@ -1,4 +1,4 @@
-import { extractSectionByNeedle, stripBold } from "./md";
+import { cleanInlineMarkdown, extractSectionByNeedle } from "./md";
 
 export type PositionNote = {
   ticker: string | null;
@@ -19,14 +19,14 @@ export function extractPositionNotes(md: string): PositionNote[] {
   const parts = main.split(/^###\s+/m).filter(Boolean);
   for (const part of parts) {
     const nl = part.indexOf("\n");
-    const heading = stripBold((nl === -1 ? part : part.slice(0, nl)).trim());
+    const heading = cleanInlineMarkdown((nl === -1 ? part : part.slice(0, nl)).trim());
     const rest = nl === -1 ? "" : part.slice(nl + 1).trim();
     if (!heading) continue;
     const hit = TICKERS.find((t) => heading.toUpperCase().startsWith(t));
     notes.push({
       ticker: hit ?? null,
       heading,
-      body: stripBold(rest.replace(/\n+/g, " ")).slice(0, 600),
+      body: rest.replace(/\n+/g, " ").trim(),
     });
   }
 
@@ -34,7 +34,7 @@ export function extractPositionNotes(md: string): PositionNote[] {
     notes.push({
       ticker: null,
       heading: "No material update",
-      body: stripBold(grouped[1]).replace(/\n+/g, " ").slice(0, 400),
+      body: grouped[1].replace(/\n+/g, " ").trim(),
     });
   }
   return notes;

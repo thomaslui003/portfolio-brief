@@ -1,4 +1,4 @@
-import { bullets, extractSectionByNeedle } from "./md";
+import { cleanInlineMarkdown, extractSectionByNeedle, rawBullets } from "./md";
 
 export type AttentionItem = {
   text: string;
@@ -8,44 +8,50 @@ export type AttentionItem = {
 export function extractAttention(md: string): AttentionItem[] {
   const body = extractSectionByNeedle(md, "what needs attention");
   if (!body) return [];
-  return bullets(body).map((text) => ({
-    text,
-    quiet: /^quiet/i.test(text) || /no material/i.test(text),
-  }));
+  return rawBullets(body).map((text) => {
+    const plain = cleanInlineMarkdown(text);
+    return {
+      text,
+      quiet: /^quiet/i.test(plain) || /no material/i.test(plain),
+    };
+  });
 }
 
 export function extractNonActions(md: string): string[] {
-  return bullets(extractSectionByNeedle(md, "explicit non-action"));
+  return rawBullets(extractSectionByNeedle(md, "explicit non-action"));
 }
 
-export function extractDelta(md: string): string {
-  return extractSectionByNeedle(md, "delta vs yesterday")
-    .replace(/\*\*/g, "")
-    .replace(/\s+/g, " ")
-    .trim();
+/** Extract bullet list of changes vs yesterday (falls back to non-empty lines). */
+export function extractDelta(md: string): string[] {
+  const body = extractSectionByNeedle(md, "delta vs yesterday");
+  if (!body) return [];
+  const items = rawBullets(body);
+  if (items.length) return items;
+  return body
+    .split("\n")
+    .map((l) => l.trim())
+    .filter(Boolean);
 }
 
 export function extractQuestions(md: string): string[] {
   const body = extractSectionByNeedle(md, "open question");
-  const numbered = [...body.matchAll(/^\d+\.\s+(.+)$/gm)].map((m) =>
-    m[1].replace(/\*\*/g, "").trim(),
-  );
+  const numbered = [...body.matchAll(/^\d+\.\s+(.+)$/gm)].map((m) => m[1].trim());
   if (numbered.length) return numbered;
-  return bullets(body);
+  return rawBullets(body);
 }
 
 export function extractKpis(md: string): string[] {
-  return bullets(extractSectionByNeedle(md, "leading indicator"));
+  return rawBullets(extractSectionByNeedle(md, "leading indicator"));
 }
 
 export function extractHealth(md: string): string[] {
-  return bullets(extractSectionByNeedle(md, "portfolio health"));
+  return rawBullets(extractSectionByNeedle(md, "portfolio health"));
 }
 
 export function extractBookMap(md: string): string | null {
   const body = extractSectionByNeedle(md, "money flow");
   const line = /book map[:\s*]*([^\n]+)/i.exec(body);
-  return line ? line[1].replace(/\*\*/g, "").trim() : null;
+  return line ? line[1].replace(/^\*\*\s*/, "").trim() : null;
 }
 
 export function extractRegime(md: string): string {

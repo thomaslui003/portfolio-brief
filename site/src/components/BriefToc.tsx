@@ -4,6 +4,7 @@ const SHORT: Record<string, string> = {
   "market regime (us + asia/hk overnight)": "Regime",
   "us premarket": "Premarket",
   "money flow / sector rotation": "Flows",
+  "valuation bands (fwd p/s house metric)": "Valuation",
   "portfolio health (quant lens)": "Health",
   "leading indicators (book map)": "KPIs",
   "what needs attention today": "Attention",
@@ -27,17 +28,15 @@ export function BriefToc({ sections }: { sections: BriefSection[] }) {
 
   return (
     <nav className="brief-toc" aria-label="Brief sections">
-      <p className="brief-toc__label">Jump</p>
+      <p className="brief-toc__label">Jump to section</p>
       <ul className="brief-toc__list">
         {sections.map((s) => {
-          const key = s.label.toLowerCase().includes("portfolio recommendation")
-            || s.label.toLowerCase().includes("book-level");
+          const key =
+            s.label.toLowerCase().includes("portfolio recommendation") ||
+            s.label.toLowerCase().includes("book-level");
           return (
             <li key={s.id}>
-              <a
-                href={`#${s.id}`}
-                className={key ? "is-key" : undefined}
-              >
+              <a href={`#${s.id}`} className={key ? "is-key" : undefined}>
                 {shortLabel(s.label)}
               </a>
             </li>
