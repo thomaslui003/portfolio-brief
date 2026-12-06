@@ -16,16 +16,7 @@ const INDEX_NAMES: Record<string, string> = {
   TNX: "10Y yield",
 };
 
-const HOLDING_ORDER = [
-  "UNH",
-  "COST",
-  "ODFL",
-  "TSLA",
-  "LEN",
-  "PG",
-  "HSY",
-  "SPCX",
-] as const;
+const HOLDING_ORDER = ["SPCX", "MU", "TSLA", "NVDA"] as const;
 
 function parsePct(raw: string): number | null {
   const cleaned = raw.replace(/[*_`]/g, "").replace(/%/g, "").trim();

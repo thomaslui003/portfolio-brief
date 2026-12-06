@@ -333,25 +333,18 @@ def refresh_markdown(md: str, quotes: dict[str, Quote], marks_as_of: str) -> str
     def cluster_pct(tickers: list[str]) -> int:
         return int(round(sum(weights.get(t, 0.0) for t in tickers)))
 
-    core = cluster_pct(["UNH", "COST", "ODFL"])
-    cyc = cluster_pct(["ODFL", "LEN"])
-    staples = cluster_pct(["COST", "PG", "HSY"])
+    core = cluster_pct(["SPCX", "MU", "TSLA"])
+    semis = cluster_pct(["NVDA", "MU"])
     beta = cluster_pct(["TSLA", "SPCX"])
     text = re.sub(
-        r"(\*\*Largest weights:\*\* UNH, COST, ODFL \()~\d+% combined",
+        r"(\*\*Largest weights:\*\* SPCX, MU, TSLA \()~\d+% combined",
         rf"\1~{core}% combined",
         text,
         count=1,
     )
     text = re.sub(
-        r"(\*\*Cyclical cluster:\*\* ODFL \+ LEN \()~\d+%",
-        rf"\1~{cyc}%",
-        text,
-        count=1,
-    )
-    text = re.sub(
-        r"(\*\*Defensive cluster:\*\* COST \+ PG \+ HSY \()~\d+%",
-        rf"\1~{staples}%",
+        r"(\*\*Semiconductors:\*\* NVDA \+ MU \()~\d+%",
+        rf"\1~{semis}%",
         text,
         count=1,
     )

@@ -4,12 +4,8 @@ import { useState } from "react";
 import type { SectorTapeRow } from "@/lib/sectorTape";
 
 const BOOK_SLEEVE_BY_ETF: Record<string, string> = {
-  XLV: "UNH",
-  XLP: "COST · PG · HSY",
-  XLI: "ODFL",
-  XLRE: "LEN",
+  XLK: "NVDA · MU · TSLA",
   XLY: "TSLA",
-  XLK: "TSLA / risk",
 };
 
 type Props = {

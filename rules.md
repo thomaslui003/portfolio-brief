@@ -10,9 +10,9 @@ Grade these against **Yahoo-refreshed** weights in `holdings.md` (each run: `pyt
 |------|-------|--------------------|
 | Single-name weight | Soft max **22%**, hard review **25%** | Flag **Review**; suggest trim band only if news/fundamentals support |
 | Top-3 combined | Soft max **60%** | Flag concentration; prefer adds elsewhere |
-| Cyclical (ODFL+LEN) | Soft max **35%** | Extra scrutiny when rates/freight/housing news is adverse |
+| Semiconductors (NVDA+MU) | Soft max **35%** | Extra scrutiny when memory prices or AI capex prints are adverse. Successor to the old cyclical band |
 | High-beta / thematic (TSLA+SPCX) | Soft max **20%** | Extra scrutiny; average-down only if **Average-down gate** below is fully met |
-| Cash | Not tracked yet | If unknown, do not assume dry powder for adds |
+| Cash | Owner-reported balance in `holdings.md` notes; **outside** position weights | Do not treat cash as a sized sleeve or assume it is available to add |
 
 ## Average-down / add-on-weakness gate
 
@@ -42,7 +42,7 @@ Each brief must include the **Valuation bands** table (exact headers in `AGENTS.
 
 **P/E filter (mandatory):** also report **forward P/E** band vs own history. **Low forward P/S does not count as valuation-attractive** if forward P/E is **High** (or N/M with a broken margin/KPI story). Stronger evidence: **both Low**. Mid/High P/S → no valuation edge for average-down.
 
-**SPCX:** P/S and P/E are **n/a**. Use theme-ETF relative (ARKX/UFO) + any premium/discount.
+**SPCX:** P/S and P/E are **n/a** until a filing confirms operating equity vs a fund. Use theme-ETF relative (ARKX/UFO) + any premium/discount. The broker labels this line SpaceX.
 
 Low band is **Watch / gate evidence**, never an automatic Add. Concentration, thesis, KPIs, and event rules still bind.
 

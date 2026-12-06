@@ -29,7 +29,7 @@ FIRST: run `python3 scripts/refresh-holdings.py`, then re-read `holdings.md`. Do
 
 Then read holdings.md, rules.md, calendar.md, notes.md, reports/latest.md, decisions/JOURNAL.md, valuation.md.
 
-Research US market conditions plus Asia/HK overnight spillover. Because this run is ~1 hour before the US cash open, gather a **US premarket** snapshot: ES/NQ/YM/RTY futures %, rates/VIX tone when relevant, and **premarket % for each holding** (Yahoo/CNBC). For each holding (UNH, COST, ODFL, TSLA, LEN, PG, HSY, SPCX) also gather latest material news and financial context (earnings dates, filings, key metrics when available). SPCX: confirm listed SpaceX vs AXS ETF wording in holdings.md; until confirmed, P/S/P/E are n/a.
+Research US market conditions plus Asia/HK overnight spillover. Because this run is ~1 hour before the US cash open, gather a **US premarket** snapshot: ES/NQ/YM/RTY futures %, rates/VIX tone when relevant, and **premarket % for each holding** (Yahoo/CNBC). For each holding (SPCX, MU, TSLA, NVDA) also gather latest material news and financial context (earnings dates, filings, key metrics when available). SPCX: broker labels the line SpaceX; P/S and P/E stay n/a until a filing confirms operating equity vs a fund. NBIS calls are out of the book.
 
 Also use the **Peers & leading indicators** table and **Sector rotation map** in holdings.md every run:
 1) Peer relative performance (holding vs peer set — flag material divergences only)

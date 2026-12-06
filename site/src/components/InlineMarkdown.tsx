@@ -2,16 +2,7 @@
 
 import type { ReactNode } from "react";
 
-const PORTFOLIO_TICKERS = new Set([
-  "UNH",
-  "COST",
-  "ODFL",
-  "TSLA",
-  "LEN",
-  "PG",
-  "HSY",
-  "SPCX",
-]);
+const PORTFOLIO_TICKERS = new Set(["TSLA", "SPCX", "NVDA", "MU"]);
 
 type Props = {
   text: string;
@@ -107,7 +98,7 @@ function renderPlain(
 ): ReactNode[] {
   if (!onSelectTicker || !chunk) return [chunk];
 
-  const tickerRe = /\b(UNH|COST|ODFL|TSLA|LEN|PG|HSY|SPCX)\b/g;
+  const tickerRe = /\b(TSLA|SPCX|NVDA|MU)\b/g;
   const out: ReactNode[] = [];
   let last = 0;
   let m: RegExpExecArray | null;

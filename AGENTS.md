@@ -20,19 +20,19 @@ Your job is **not** to place trades. Your job is to produce a **1–2 page** dai
 
 ## Research protocol
 
-For **each** holding (UNH, COST, ODFL, TSLA, LEN, PG, HSY, SPCX):
+For **each** holding (SPCX, MU, TSLA, NVDA):
 
 1. Latest **price / % day change** and, on weekday pre-open runs, **premarket %** if available (cite source).  
 2. **Peer relative performance** using the peer set in `holdings.md` → Peers & leading indicators. Same-day (or last session) % for holding vs 1–3 peers when available. Flag only **material divergences**; industry-wide co-moves go in one compact line.  
-3. **Leading indicators / KPIs** from that same table (rates/mortgage for LEN, freight/ISM for ODFL, cocoa for HSY, utilization/CMS for UNH, membership/traffic for COST, deliveries/margin for TSLA, theme-ETF context for SPCX). Adverse KPI moves matter even if the stock is quiet.  
+3. **Leading indicators / KPIs** from that same table (DRAM/NAND and HBM for MU, accelerator demand/guide for NVDA, deliveries/margin for TSLA, theme-ETF and listing identity for SPCX). Adverse KPI moves matter even if the stock is quiet.  
 4. **2–4 material headlines** from the last ~24–48h (skip if quiet).  
-5. **Financial context** when available: next earnings date, recent earnings/guidance, notable filing (8-K/10-Q), margin or volume commentary for cyclicals (ODFL, LEN), input costs (HSY), policy/utilization (UNH), membership/traffic (COST).  
+5. **Financial context** when available: next earnings date, recent earnings/guidance, notable filing (8-K/10-Q), memory pricing/margin for MU, datacenter guide for NVDA, deliveries/margin for TSLA, listing identity for SPCX.  
 6. **Valuation bands (required every run)** — house metric is **forward P/S** vs own history (`valuation.md` + `rules.md` Valuation bands). Report spot fwd P/S, sourced min/max (trailing proxy OK if labeled), **P/S band** (Low/Mid/High), **fwd P/E** spot + band. **SPCX:** n/a — theme relative only. Low P/S is **not** a buy; it may satisfy the valuation leg of the Average-down gate **only if** fwd P/E is not High and thesis/KPI/bands/events also pass. Note whether price looks attractive on **fwd P/S vs history**, merely cheap vs cost, or still rich.  
 7. Map news + peer/KPI + valuation signal → **thesis** and **kill criteria** in `holdings.md`. Apply `rules.md` **Average-down gate** (including P/E filter) before any **[Consider]** average-down / add-on-weakness.  
 
 Then **portfolio layer**:
 
-- Market regime: US futures/indices, rates (esp. for LEN), freight/industrial tone (ODFL), consumer (COST/PG/HSY), healthcare policy (UNH), risk appetite (TSLA/SPCX).  
+- Market regime: US futures/indices, rates, semiconductor / AI capex tone (NVDA, MU), risk appetite (TSLA/SPCX).  
 - Include brief **Asia/HK overnight** risk tone when relevant (China, FX, risk-on/off).  
 - **US premarket** (required on weekday sessions before cash open): index futures (ES/NQ/YM/RTY), 10Y/VIX tone when relevant, and **premarket % for each holding** when available. Cite Yahoo Finance / CNBC / reputable wire. On holiday/weekend: state closed — omit the premarket table.  
 - **Money flow / sector rotation** (Bloomberg-style “where is the money”): last session (and ~5-day if available) leaders vs laggards among sector SPDRs and style proxies — see `holdings.md` → Sector rotation map. Cite public sources (Yahoo/Finviz/ETF.com/reputable wires). Do **not** invent Bloomberg terminal flows; use sector ETF performance + any published fund-flow headlines when available. Explicitly map winners/losers → this book’s clusters (healthcare, staples, industrials, housing/rates, high-beta/theme).  
@@ -104,14 +104,10 @@ Past briefs restated the same print (CPI, 10y, Freddie, P/E, cocoa, unlock size)
 | NQ | Nasdaq 100 futures | +0.35 |
 | YM | Dow futures | +0.12 |
 | RTY | Russell 2000 futures | -0.05 |
-| UNH | UnitedHealth | +0.40 |
-| COST | Costco | -0.15 |
-| ODFL | Old Dominion | +0.10 |
+| SPCX | SpaceX | +0.30 |
+| MU | Micron Technology | -0.40 |
 | TSLA | Tesla | +0.80 |
-| LEN | Lennar | -0.55 |
-| PG | Procter & Gamble | +0.05 |
-| HSY | Hershey | -0.20 |
-| SPCX | SPCX ETF | +0.30 |
+| NVDA | NVIDIA | -0.25 |
 ```
 
 Use signed percentages as numbers (e.g. `+0.22` / `-0.55`). Prefer continuous futures % vs prior settle (or indicated cash index % if futures unavailable — note which). Holdings: Yahoo/CNBC premarket % vs prior close.
@@ -138,14 +134,10 @@ Use signed percentages as numbers (e.g. `+3.29` / `-0.59`). Sector names from `h
 ```markdown
 | Ticker | Fwd P/S | P/S min | P/S max | P/S band | Fwd P/E | P/E band | Gate |
 |--------|---------|---------|---------|----------|---------|----------|------|
-| UNH | 0.79 | 0.52 | 1.75 | Low | 18.51 | Mid | No — size/thesis |
-| COST | … | … | … | … | … | … | … |
-| ODFL | … | … | … | … | … | … | … |
-| TSLA | … | … | … | … | … | … | … |
-| LEN | … | … | … | … | … | … | … |
-| PG | … | … | … | … | … | … | … |
-| HSY | … | … | … | … | … | … | … |
 | SPCX | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
+| MU | … | … | … | … | … | … | … |
+| TSLA | … | … | … | … | … | … | … |
+| NVDA | … | … | … | … | … | … | … |
 ```
 
 **Gate column:** `Yes` only if P/S band is Low **and** P/E band is not High **and** thesis/KPI not broken (size/events still may block a Consider). Otherwise `No` + ≤6-word reason. One line of method/source under the table. Copy spots/ranges from `valuation.md` unless a print moved them; then update `valuation.md`.
@@ -154,7 +146,7 @@ Use signed percentages as numbers (e.g. `+3.29` / `-0.59`). Sector names from `h
 Weights / clusters / underwater / rule bands — **short**. Peer section: **only material divergences** (holding vs 1–3 peers). Industry-wide co-moves = one line, not a peer-by-peer recap.
 
 ## Leading indicators (book map)
-KPI **values** only (Freddie, ISM/Cass, cocoa, utilization, membership, deliveries/margin, theme ETF). One line per live KPI. Quiet: “no material KPI move”. No thesis recap.
+KPI **values** only (DRAM/NAND/HBM, accelerator demand, deliveries/margin, theme ETF). One line per live KPI. Quiet: “no material KPI move”. No thesis recap.
 
 ## What needs attention today
 3–5 bullets max. Name the issue and the decision implication. Do not paste KPI numbers already above. Quiet names: one line.
@@ -164,14 +156,10 @@ KPI **values** only (Freddie, ISM/Cass, cocoa, utilization, membership, deliveri
 
 | Ticker | Quant | Fundamental | Net | Note (≤12 words) |
 |--------|-------|-------------|-----|------------------|
-| UNH | Hold | Hold | Hold | … |
-| COST | … | … | … | … |
-| ODFL | … | … | … | … |
+| SPCX | Hold | Hold | Hold | … |
+| MU | … | … | … | … |
 | TSLA | … | … | … | … |
-| LEN | … | … | … | … |
-| PG | … | … | … | … |
-| HSY | … | … | … | … |
-| SPCX | … | … | … | … |
+| NVDA | … | … | … | … |
 
 Rules of thumb:
 - **Quant** weights concentration, cluster risk, drawdown vs cost, sector rotation vs sleeve, rule bands.

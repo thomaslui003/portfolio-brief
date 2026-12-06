@@ -6,7 +6,7 @@ export type PositionNote = {
   body: string;
 };
 
-const TICKERS = ["UNH", "COST", "ODFL", "TSLA", "LEN", "PG", "HSY", "SPCX"] as const;
+const TICKERS = ["TSLA", "SPCX", "NVDA", "MU"] as const;
 
 export function extractPositionNotes(md: string): PositionNote[] {
   const body = extractSectionByNeedle(md, "position notes");

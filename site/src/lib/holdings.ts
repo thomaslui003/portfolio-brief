@@ -55,25 +55,18 @@ const CLUSTERS: {
   note: string;
 }[] = [
   {
-    id: "core",
-    name: "Core compounders",
-    tickers: ["UNH", "COST", "ODFL"],
+    id: "top",
+    name: "Largest lines",
+    tickers: ["SPCX", "MU", "TSLA"],
     softLimit: POLICY_LIMITS.topThreeSoft,
-    note: "Largest long-term compounders — overlaps staples & cyclical",
+    note: "Top-3 concentration vs the 60% soft band",
   },
   {
-    id: "cyclical",
-    name: "Cyclical",
-    tickers: ["ODFL", "LEN"],
+    id: "semis",
+    name: "Semiconductors",
+    tickers: ["NVDA", "MU"],
     softLimit: POLICY_LIMITS.cyclicalSoft,
-    note: "Freight + housing / rates sensitivity",
-  },
-  {
-    id: "staples",
-    name: "Staples ballast",
-    tickers: ["COST", "PG", "HSY"],
-    softLimit: null,
-    note: "Defensive sleeve — watch valuation & cocoa",
+    note: "Accelerators + memory — uses the 35% cyclical soft band",
   },
   {
     id: "highbeta",

@@ -285,8 +285,9 @@ export function BookView({
             Risk sleeves &amp; policy bands
           </h2>
           <p className="section-caption__meta">
-            Sleeves intentionally overlap (e.g., COST in Core + Staples; ODFL in
-            Core + Cyclical) · limits from rules.md
+            Sleeves overlap where a name sits in more than one band (MU in
+            Largest lines + Semiconductors; TSLA and SPCX in Largest lines +
+            High-beta) · limits from rules.md
           </p>
         </div>
         <div className="cluster-grid">
