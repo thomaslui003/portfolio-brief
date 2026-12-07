@@ -1,172 +1,153 @@
-# Portfolio brief — 2026-12-04
+# Portfolio brief — 2026-12-07
 
 > Not investment advice. Research and decision-support only. Verify prices, filings, and news before acting.
 
-**Session:** US cash **open** (Fri). Marks as-of **2026-12-04** Yahoo; Qty/cost as-of **2026-08-02**. Premarket % table = **session % vs Thu Dec 3 close** (~09:35 ET post–NFP). Money-flow table = last cash session **Thu Dec 3**.
+**Session:** US cash **open** (Mon). Marks as-of **2026-12-07** Yahoo; Qty/cost as-of **2026-12-06** (new 4-name book). Premarket % table = **session % vs Fri Dec 4 close** (~09:30 ET). Money-flow table = last cash session **Fri Dec 4**.
 
 ## Market regime (US + Asia/HK overnight)
 
-- **US open:** Soft NFP + OpenAI revenue-shortfall tape — NQ hard soft, Dow mildly green, defensive bid ([Yahoo live](https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html); [CNBC NFP](https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html)).
-- **Asia/HK (Fri):** Nikkei **59,944.73 (−2.70%)**; HSI **22,272.52 (−1.17%)**; Kospi **5,241.55 (−5.01%)**; Shanghai **3,618.69 (−1.24%)** — AI/tech washout after OpenAI miss narrative ([RTHK](https://news.rthk.hk/rthk/en/component/k2/1880329-20261204.htm); [The Edge](https://edgeconsultancykw.com/asia-market-wrap-4-december-2026/)).
-- **Rates / vol / oil:** US10Y ~**5.03%** (eases post-NFP); VIX ~**19.8**; WTI ~**$82.5** ([Yahoo ^TNX/^VIX/CL=F](https://finance.yahoo.com/)).
-- **Prints:** Nov NFP **−6k** (cons. ~**+86–90k**); U-3 **4.0%**; AHE **+0.2% / +3.0% YoY**; Sep/Oct revised **−78k** combined ([BLS](https://www.bls.gov/news.release/empsit.nr0.htm)). FedWatch still ~**93%** +25 bp Dec ([Realtor.com/CME](https://www.realtor.com/news/trends/jobs-report-unemployment-rate-november-2026/)).
+- **US open:** NQ soft into FOMC week on AI/semiconductor reassessment; Dow near flat ([Reuters/Investing](https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398); [Yahoo live](https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html)).
+- **Asia/HK (Mon):** Nikkei **59,623.36 (−0.54%)**; HSI **22,351.86 (+0.36%)**; Kospi **5,223.94 (−0.34%)**; Shanghai **3,600.62 (−0.50%)**; Taiex **−5.07%** on export-control / AI washout ([Nikkei Indexes](https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12072026&idx=nk225); [Sharecast](https://www.sharecast.com/news/market-report-asia/asian-markets-nikkei-225-hang-seng-kospi-artificial-intelligence-kioxia-federal-reserve-semiconductor-stocks--24390650.html); [The Edge](https://edgeconsultancykw.com/asia-market-wrap-7-december-2026/)).
+- **Rates / vol / oil:** US10Y ~**5.02%**; VIX ~**22.7**; WTI ~**$83.5** ([Yahoo ^TNX/^VIX/CL=F](https://finance.yahoo.com/)).
+- **Policy week:** FOMC **Dec 8–9**; ~**25 bp** hike still widely priced despite soft NFP ([Fed calendars](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm); [ING](https://think.ing.com/articles/fed-returns-to-hiking-and-will-signal-more-for-2027/)).
 
 ## US premarket
 
-Cash open; table = **session % vs Thu close** (~09:35 ET). Book gaps: **HSY/LEN/UNH/COST/PG** bid on soft labor / defensive rotation; **NQ / TSLA / SPCX** soft on AI washout.
+Cash open; table = **session % vs Fri close**. Book gaps: **TSLA** hard soft after merger talks end; **MU/NVDA** soft with semis; **SPCX** milder than TSLA but still red into tomorrow’s unlock.
 
 | Symbol | Name | Premarket % |
 |--------|------|-------------|
-| ES | S&P 500 futures | -0.65 |
-| NQ | Nasdaq 100 futures | -1.94 |
-| YM | Dow futures | +0.22 |
-| RTY | Russell 2000 futures | +0.07 |
-| UNH | UnitedHealth | +2.01 |
-| COST | Costco | +1.20 |
-| ODFL | Old Dominion | +0.79 |
-| TSLA | Tesla | -0.97 |
-| LEN | Lennar | +2.16 |
-| PG | Procter & Gamble | +1.34 |
-| HSY | Hershey | +3.13 |
-| SPCX | SPCX ETF | -1.44 |
+| ES | S&P 500 futures | -0.44 |
+| NQ | Nasdaq 100 futures | -1.12 |
+| YM | Dow futures | -0.04 |
+| RTY | Russell 2000 futures | -0.34 |
+| SPCX | SpaceX | -2.58 |
+| MU | Micron Technology | -8.09 |
+| TSLA | Tesla | -11.80 |
+| NVDA | NVIDIA | -6.91 |
 
 ## Money flow / sector rotation
 
-Last cash session **Thu Dec 3** (Yahoo). Fri NQ/AI washout + defensive bid **not** in the table.
+Last cash session **Fri Dec 4** (Yahoo). Mon AI/TSLA–SPCX deal tape **not** in the table.
 
-- **Leaders (Thu):** **XLK (Technology) +1.84%**, **XLB (Materials) +1.24%**, **XLI (Industrials) +0.83%**, **XLU (Utilities) +0.34%**.
-- **Laggards (Thu):** **XLC (Communication Services) −1.75%**, **XLE (Energy) −1.27%**, **XLF (Financials) −1.07%**, **XLV (Health Care) −0.72%**.
-- **~5-day:** **XLK +7.25%** / **XLI +5.74%** / **XLE +3.17%** lead; **XLP (Consumer Staples) −0.65%** / **XLV −0.63%** still soft on the week.
-- **Style (Thu):** **IWF (growth) +0.47%** / **IWM (small caps) −0.09%** / **IWD (value) −0.25%**.
+- **Leaders (Fri):** **XLV (Health Care) +1.57%**, **XLRE (Real Estate) +1.07%**, **XLP (Consumer Staples) +1.00%**, **XLB (Materials) +0.75%**.
+- **Laggards (Fri):** **XLK (Technology) −3.76%**, **XLI (Industrials) −0.96%**, **XLY (Consumer Discretionary) −0.68%**, **XLU (Utilities) −0.54%**.
+- **~5-day:** **XLI +3.07%** / **XLE (Energy) +2.01%** / **XLU +1.55%** lead; **XLF (Financials) −1.24%** soft.
+- **Style (Fri):** **IWF (growth) −2.80%** / **IWM (small caps) −0.33%** / **IWD (value) −0.21%**; **SMH (Semiconductors) −6.05%**.
 - **Fund flows:** No sourced ETF flow print — **price leadership only**.
-- **Book map:** Thu XLK lead reversed Fri into OpenAI/NQ hit (TSLA/SPCX); Fri XLP/XLV bid helps COST/PG/UNH; soft NFP builder co-bid ≠ LEN Gate clear; XLI still constructive for ODFL on ~5D.
+- **Book map:** Fri XLK/SMH washout fights the whole book (MU/NVDA/TSLA/SPCX); Mon deal-off + Bernstein MU cut extend that fight into FOMC week.
 
 | ETF | Sector | 1D % | ~5D % |
 |-----|--------|------|-------|
-| XLY | Consumer Discretionary | -0.49 | +2.79 |
-| XLP | Consumer Staples | +0.03 | -0.65 |
-| XLE | Energy | -1.27 | +3.17 |
-| XLF | Financials | -1.07 | +0.16 |
-| XLV | Health Care | -0.72 | -0.63 |
-| XLI | Industrials | +0.83 | +5.74 |
-| XLB | Materials | +1.24 | +1.93 |
-| XLRE | Real Estate | +0.23 | +0.07 |
-| XLK | Technology | +1.84 | +7.25 |
-| XLU | Utilities | +0.34 | +2.38 |
-| XLC | Communication Services | -1.75 | +3.08 |
+| XLY | Consumer Discretionary | -0.68 | -0.02 |
+| XLP | Consumer Staples | +1.00 | -0.06 |
+| XLE | Energy | +0.13 | +2.01 |
+| XLF | Financials | -0.27 | -1.24 |
+| XLV | Health Care | +1.57 | +0.64 |
+| XLI | Industrials | -0.96 | +3.07 |
+| XLB | Materials | +0.75 | +0.84 |
+| XLRE | Real Estate | +1.07 | +0.50 |
+| XLK | Technology | -3.76 | +0.41 |
+| XLU | Utilities | -0.54 | +1.55 |
+| XLC | Communication Services | -0.55 | +0.51 |
 
 ## Valuation bands (fwd P/S house metric)
 
 | Ticker | Fwd P/S | P/S min | P/S max | P/S band | Fwd P/E | P/E band | Gate |
 |--------|---------|---------|---------|----------|---------|----------|------|
-| UNH | 0.79 | 0.52 | 1.75 | Low | 18.51 | Mid | No — size/thesis |
-| COST | 1.34 | 0.47 | 1.75 | Mid | 43.87 | High | No — Mid/High |
-| ODFL | 7.01 | 1.67 | 9.65 | Mid | 33.38 | Mid | No — Mid P/S |
-| TSLA | 12.33 | 1.42 | 30.25 | Mid | 174.74 | High | No — Mid/High |
-| LEN | 0.65 | 0.43 | 1.33 | Low | 15.05 | High | No — P/E filter |
-| PG | 3.77 | 2.80 | 4.83 | Mid | 20.52 | Mid | No — Mid P/S |
-| HSY | 2.96 | 2.98 | 3.62 | Low | 19.77 | Low | Yes — soft size |
 | SPCX | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
+| MU | 2.98 | 1.17 | 18.98 | Low | 3.80 | Low | No — size/bands |
+| TSLA | 13.77 | 1.42 | 30.25 | Mid | 169.38 | High | No — Mid/High |
+| NVDA | 5.25 | pending | pending | pending | 8.95 | pending | No — bands pending |
 
-Method: spots/ranges from `valuation.md` (as-of 2026-08-19; trailing P/S proxy for ranges). No monthly consensus refresh this run ([valuation.md](../valuation.md)).
+Method: MU/TSLA/NVDA spots [StockAnalysis](https://stockanalysis.com/) 2026-12-07; MU/TSLA ranges GuruFocus **trailing proxy**; NVDA range still pending (`valuation.md`).
 
 ## Portfolio health (quant lens)
 
-- **Bands:** COST/UNH/TSLA ≈ **53.0%** (under soft top-3 **60%**); COST soft-max **22%** pressure (**20.8%**). Cyclical **~25.3%**, staples **~38.1%**, high-beta **~19.1%** (soft thematic **20%**). No hard single-name breach. MV ≈ **$31,950**.
-- **Underwater vs cost:** LEN **−29.0%**, SPCX **−8.9%**; HSY ~flat (**+0.1%**).
-- **Peer divergences:** **SPCX** lags **ARKX/UFO** on Fri AI washout. **ODFL** trails **XPO** mildly (SAIA quieter). Managed-care co-bid (UNH with HUM/ELV). Builders co-bid (LEN with DHI/PHM). **HSY** bounce despite cocoa bid — watch input, not peer break.
-- **Average-down gate:** **Fails** for LEN/COST/TSLA/SPCX/ODFL/UNH. HSY valuation leg clears — still **no Consider** (soft size + cocoa Watch + Dec event stack).
+- **Bands:** SPCX **42.9%** / MU **36.0%** both through hard single-name **25%**; top-3 SPCX/MU/TSLA ~**91%** (≫ soft **60%**); semis NVDA+MU ~**45%** (soft **35%**); high-beta TSLA+SPCX ~**55%** (soft **20%**). MV ≈ **$29,696**.
+- **Underwater vs cost:** all four — NVDA **−22.1%**, MU **−14.6%**, TSLA **−9.3%**, SPCX **−9.1%**.
+- **Peer divergences:** **TSLA** idiosyncratic hard soft vs GM/F ~flat after deal termination. **MU** soft with WDC (memory co-move) after Bernstein DRAM-peak cut. **SPCX** softer than ARKX/UFO but less than TSLA. NVDA soft with AMD/AVGO/TSM (industry washout + 10-Q overhang).
+- **Average-down gate:** **Fails** for all names (size/clusters; TSLA Mid/High; NVDA bands pending; SPCX n/a).
 
 ## Leading indicators (book map)
 
-- **NFP Nov (printed):** **−6k** / U-3 **4.0%** / AHE **+0.2% / +3.0%** — soft payrolls, cooler wages; Dec hike still ~fully priced ([BLS](https://www.bls.gov/news.release/empsit.nr0.htm); [Realtor.com/CME](https://www.realtor.com/news/trends/jobs-report-unemployment-rate-november-2026/)).
-- **Freddie (Dec 3):** 30y **7.21%** unchanged / 15y **6.50%** ([Freddie Mac](https://www.freddiemac.com/pmms); [Freddie release](https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-hold-steady-721)).
-- **HSY / cocoa:** CC=F ~**$5.45k** (+~4% Fri) — input Watch intact ([Yahoo CC=F](https://finance.yahoo.com/quote/CC%3DF/)).
-- **UNH / AEP + Fairview:** AEP ends **Dec 7**; Fairview MA exit **Jan 1, 2027**; Stars/CMS risk live ([UHC Fairview](https://www.uhc.com/fairview); [Healthcare Dive](https://www.healthcaredive.com/news/medicare-advantage-star-ratings-lawsuits-tracker/875839/)).
-- **SPCX / Dec 8:** unlock up to ~**798M** overlaps **FOMC day 1** ([Orbit Economics](https://orbiteconomics.com/spacex-lockup-schedule/); [Fed calendars](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)).
-- **TSLA Dec 3 meeting:** directors / say-on-pay / auditor **approved**; Denholm: **no SpaceX agreement yet** — ≠ unlock clearance ([SEC 8-K](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm); [CNBC](https://www.cnbc.com/2026/12/03/tesla-sa.html)).
-- **Quiet KPIs:** ISM Services / ODFL Nov ops / COST Nov traffic unchanged vs prior brief — no material new print.
+- **TSLA / SPCX deal:** special committees **terminated** combination talks on valuation/terms ([Tesla 8-K](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm); [SpaceX IR](https://ir.spacex.com/updates/releases-details/2026/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination-2026-kr83nkXnmc/default.aspx); [CNBC](https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html)).
+- **SPCX unlock:** next remainder **Dec 8** (up to ~**798M**) overlaps **FOMC day 1** ([Orbit Economics](https://orbiteconomics.com/spacex-lockup-schedule/)).
+- **MU / memory:** Bernstein cut to Market Perform / **$760** PT on DRAM/NAND peak in 6–12 months; Mizuho keeps Outperform, cuts PT to **$1,100** ([CNBC](https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html); [Investing.com/Mizuho](https://www.investing.com/news/analyst-ratings/mizuho-cuts-micron-stock-price-target-to-1100-from-1400-on-multiple-compression-93CH-5070500)). Next earnings **Dec 17 AMC** ([StockAnalysis](https://stockanalysis.com/stocks/mu/statistics/)).
+- **NVDA / ICFR:** Form 12b-25 — 10-Q delayed; material weaknesses / tone-at-the-top; extension through **Dec 9**; Huang House Intel hearing **Dec 10** ([SEC 12b-25](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm); [Reuters/Investing](https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398)).
+- **Quiet KPIs:** no new DRAM contract print beyond analyst notes; China EV peer tape quiet vs TSLA idio move.
 
 ## What needs attention today
 
-- **Soft NFP into Dec FOMC** — cools labor but FedWatch still prices +25 bp; do not treat payroll miss as Add clearance for rates-sensitive sleeves.
-- **AI/NQ washout (OpenAI)** — high-beta Watch; SPCX lag vs theme peers into Dec 8 unlock + FOMC.
-- **LEN Review** — builder bounce on soft labor ≠ Gate (P/E filter + Freddie still >7%).
-- **UNH** — AEP ends Sun Dec 7; Fairview/Stars Watch unchanged.
-- Quiet / Hold: COST soft-max + Mid/High Gate; ODFL Mid P/S; PG ballast; HSY Gate soft-size only with cocoa Watch.
+- **Concentration Review** — SPCX and MU each through hard **25%**; high-beta and semis sleeves both far through soft bands after the Dec 6 broker reset.
+- **TSLA/SPCX deal-off** — valuation narrative reset into Dec 8 unlock + FOMC; Watch, not Add.
+- **MU cycle debate** — Bernstein peak call vs management/Mizuho tighter-for-longer; size already blocks any Consider.
+- **NVDA filing/governance** — 10-Q extension and ICFR weaknesses into Dec 9–10; Watch.
+- Quiet Hold on size elsewhere: no sleeve tilt until FOMC + unlock clear.
 
 ## Position ratings (dual lens)
 
 | Ticker | Quant | Fundamental | Net | Note (≤12 words) |
 |--------|-------|-------------|-----|------------------|
-| UNH | Hold | Watch | Watch | AEP ends Dec 7; Fairview/Stars |
-| COST | Hold | Hold | Hold | Soft-max size; Mid/High Gate |
-| ODFL | Hold | Hold | Hold | Nov ops firm; Mid P/S |
-| TSLA | Watch | Watch | Watch | Meeting done; Mid/High + FOMC |
-| LEN | Review | Review | Review | Soft NFP bounce; P/E blocks |
-| PG | Hold | Hold | Hold | Staples ballast; quiet |
-| HSY | Watch | Watch | Watch | Cocoa bid; Gate soft-size |
-| SPCX | Watch | Watch | Watch | Dec 8 unlock overlaps FOMC |
+| SPCX | Review | Watch | Review | Hard size; unlock+FOMC; deal off |
+| MU | Review | Watch | Review | Hard size; Bernstein DRAM peak |
+| TSLA | Watch | Watch | Watch | Deal terminated; Mid/High Gate |
+| NVDA | Watch | Watch | Watch | 10-Q/ICFR into Dec 9–10 |
 
 ## Position notes (fundamental lens)
 
-### TSLA — meeting resolved; Gate unchanged
-Shareholders re-elected Musk/Denholm/Straubel and approved say-on-pay/auditor; chair said no SpaceX deal yet. Mid/High Gate + Dec 8 unlock/FOMC stack → **Watch**, not Consider ([SEC 8-K](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm); [CNBC](https://www.cnbc.com/2026/12/03/tesla-sa.html)).
+### TSLA / SPCX — combination talks ended
+Tesla and SpaceX special committees could not agree on terms including valuation; committees dissolved. TSLA Mid/High Gate + high-beta cluster → **Watch**. SPCX n/a Gate + **Dec 8** unlock into FOMC → **Review** size, not Consider ([Tesla 8-K](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm); [SpaceX IR](https://ir.spacex.com/updates/releases-details/2026/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination-2026-kr83nkXnmc/default.aspx)).
 
-### LEN — soft NFP bounce ≠ average-down
-Builders co-bid with softer labor/10y; Low P/S still fails P/E filter and Freddie remains elevated (see KPI). **Hold policy** on size; Net **Review**.
+### MU — valuation leg ≠ size clearance
+Fwd P/S Low / fwd P/E Low on trailing-proxy history, but hard single-name + semis soft-band breach block the Average-down gate. Bernstein DRAM-peak note elevates cycle Watch into **Dec 17** print ([CNBC](https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html)).
 
-### SPCX — theme lag into unlock week
-Fri AI washout hits theme sleeve; unlock supply + FOMC day 1 still event-blind. n/a Gate. **No Consider.**
-
-### UNH — policy Watch through AEP end
-AEP closes Dec 7; Fairview Jan-1 exit and Stars/CMS stack keep thesis risk elevated; Low P/S still fails Gate on size + thesis.
-
-**No material update:** COST (size/Mid-High); ODFL (Nov ops already logged); PG (quiet); HSY (cocoa Watch only — see KPI).
+### NVDA — filing/governance overhang
+Delayed 10-Q and disclosed ICFR weaknesses keep Fundamental on **Watch** despite smaller weight; accelerator thesis not killed by the notice alone ([SEC 12b-25](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm)).
 
 ## Portfolio recommendation (book-level)
 
-**[Hold policy]** through **Dec 7 AEP end / Dec 8 unlock / Dec 8–9 FOMC**, with **LEN Review** and **UNH/SPCX/TSLA/HSY Watches** still in force; soft NFP and OpenAI/NQ washout are not Add signals. Why: Fri defensive bid helps XLP/XLV sleeves but does not clear Gates or soft-max/high-beta pressure; rates-sensitive LEN still fails P/E filter (see valuation + Freddie). Falsifier: cool Dec path that de-prices further hikes *and* unlock digested with sustained theme RS *and* LEN peer RS with fwd P/E not High — otherwise stance stays Hold policy / Watch. Sleeve tilt: none.
+**[Hold policy]** through **Dec 8 unlock / Dec 8–9 FOMC**, with **SPCX/MU Review** on hard single-name and cluster breaches after the Dec 6 reset; deal-off and AI/semi washout are not Add signals. Why: rotation is fighting XLK/SMH sleeves, every Gate fails on size and/or valuation bands, and event stack is dense (see health + KPI). Falsifier: unlock digested with sustained theme RS *and* FOMC path that de-stresses NQ *and* owner trims into soft bands — otherwise stance stays Hold policy / Review. Sleeve tilt: none.
 
 ## Ranked suggestions (max 3)
 
-1. **[Hold policy]** No size change into Dec 8–9 FOMC week — soft NFP and AI/OpenAI tape are not Add signals. Evidence: BLS print + FedWatch still hike-heavy + Yahoo open. Confidence: **High**. Falsifier: clear cool labor/Freddie path that de-prices further hikes *and* sustained risk-on with book sleeves leading beyond a one-day repair.
+1. **[Hold policy]** No size adds into Dec 8 unlock overlapping FOMC — deal termination and AI/semi washout are not Gate clearance. Evidence: Tesla 8-K + Fed calendar + valuation table. Confidence: **High**. Falsifier: unlock digested with sustained SPCX theme RS *and* cool SEP that de-prices further hikes while book sleeves lead.
 
-2. **[Watch]** SPCX/TSLA through Dec 8 unlock overlapping FOMC day 1 — Dec 3 ballot and “no deal yet” are not Gate clearance. Evidence: SEC 8-K + lockup calendar; Gate Mid/High / n/a. Confidence: **High**. Falsifier: unlock digested with sustained theme RS *and* (for TSLA) Q8 transparency that does not trip kill criteria.
+2. **[Review]** SPCX and MU size vs hard **25%** single-name / soft cluster bands after the Dec 6 broker paste. Evidence: Portfolio health weights; MU Bernstein cycle note does not authorize Consider. Confidence: **High**. Falsifier: owner confirms intentional overweight *and* KPI path that keeps HBM/memory thesis intact without further concentration.
 
-3. **[Review]** LEN thesis/size after soft-NFP builder bounce — Hold policy on weakness; pair with HSY cocoa Watch (soft-size only). Evidence: KPI Freddie/NFP + valuation Gate. Confidence: **High**. Falsifier: sustained peer RS with P/E band not High *and* purchase demand turns on the next housing print (HSY: cocoa fade without volume break).
+3. **[Watch]** NVDA through Dec 9 10-Q window and Dec 10 Huang hearing; pair with TSLA post-deal execution (deliveries/margin) not merger narrative. Evidence: SEC 12b-25 + Reuters week preview. Confidence: **Med**. Falsifier: timely clean 10-Q with no further ICFR escalation *and* TSLA peer RS without kill-criteria misses.
 
 ## Explicit non-actions
 
-- Do not treat soft NFP, Fri XLP/XLV bid, HSY Gate, or TSLA meeting choreography as Add clearance.
-- Do not size-tilt COST near soft-max or high-beta near soft **20%** on residual Dow green alone.
+- Do not treat MU Low/Low valuation, TSLA drawdown vs cost, or SPCX deal headlines as average-down clearance while hard size bands are breached.
+- Do not size-tilt high-beta (~**55%**) or semis (~**45%**) on a one-session NQ repair alone.
 
 ## Delta vs yesterday
 
-- **Nov NFP printed −6k** (U-3 **4.0%**; AHE cooler) — FedWatch still ~**93%** +25 bp Dec; soft labor ≠ Add.
-- **Freddie Dec 3 printed** 30y **7.21%** / 15y **6.50%**; money-flow window rolls to **Thu Dec 3** (XLK/XLI lead; Fri reverses XLK).
-- **TSLA meeting printed** (directors/pay/auditor); Asia AI washout; SPCX lags theme peers; HSY ~flat vs cost; high-beta ~**19.1%**.
+- **Book reset (Dec 6):** holdings are now **SPCX / MU / TSLA / NVDA** (prior Dec 4 brief was the 8-name sleeve) — concentration rules re-bind immediately.
+- **TSLA–SPCX combination talks terminated** (valuation/terms); Mon session gaps TSLA hardest.
+- **MU Bernstein downgrade** + Fri XLK/SMH washout carry into FOMC/unlock week; NVDA 10-Q extension still live through **Dec 9**.
 
 ## Open questions for next run
 
-1. Does Dec 8–9 FOMC SEP / presser reconfirm hike path after soft NFP, or open a softer January lean?
-2. Any Fairview opposition/order, or clearer UNH Stars-reform / CRUSH exposure sizing as AEP ends Dec 7?
-3. Owner confirm: SPCX instrument label (AXS ETF vs listed SpaceX) before treating Dec 8 as equity unlock vs theme proxy?
+1. Does Dec 9 FOMC SEP / Warsh presser reconfirm further 2027 hikes, or open a softer path after soft NFP?
+2. Any sourced post-unlock SPCX float/supply digest, and does theme RS vs ARKX/UFO stabilize?
+3. Owner confirm: intentional hard overweight on SPCX/MU, and SPCX instrument identity (operating equity vs fund) before treating unlock math as equity supply?
 
 ## Sources
 
-- [Yahoo — Fri Dec 4 live session](https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html)
-- [CNBC — Nov NFP −6k / U-3 4.0%](https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html)
-- [BLS — Employment Situation Nov 2026](https://www.bls.gov/news.release/empsit.nr0.htm)
-- [Realtor.com — FedWatch ~93% +25 bp Dec](https://www.realtor.com/news/trends/jobs-report-unemployment-rate-november-2026/)
-- [RTHK — HK/Asia AI washout Dec 4](https://news.rthk.hk/rthk/en/component/k2/1880329-20261204.htm)
-- [The Edge — Asia wrap Kospi −5.01%](https://edgeconsultancykw.com/asia-market-wrap-4-december-2026/)
-- [Freddie Mac — PMMS Dec 3 (7.21% / 6.50%)](https://www.freddiemac.com/pmms)
-- [Freddie release — rates hold at 7.21%](https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-hold-steady-721)
-- [SEC — Tesla Item 5.07 Dec 3 meeting](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm)
-- [CNBC — Denholm no SpaceX agreement yet](https://www.cnbc.com/2026/12/03/tesla-sa.html)
+- [Yahoo — Mon Dec 7 live session](https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html)
+- [Reuters/Investing — AI reassessment; futures; NVDA/TSLA](https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398)
+- [Tesla 8-K — combination talks terminated](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm)
+- [SpaceX IR — discontinues Tesla combination evaluation](https://ir.spacex.com/updates/releases-details/2026/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination-2026-kr83nkXnmc/default.aspx)
+- [CNBC — SpaceX and Tesla terminate merger talks](https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html)
+- [CNBC — Micron Bernstein downgrade / DRAM peak](https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html)
+- [Investing.com — Mizuho MU PT cut, Outperform kept](https://www.investing.com/news/analyst-ratings/mizuho-cuts-micron-stock-price-target-to-1100-from-1400-on-multiple-compression-93CH-5070500)
+- [SEC — NVIDIA Form 12b-25 (late 10-Q / ICFR)](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm)
+- [Nikkei Indexes — Dec 7 close](https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12072026&idx=nk225)
+- [Sharecast — Asia tech / Fed week](https://www.sharecast.com/news/market-report-asia/asian-markets-nikkei-225-hang-seng-kospi-artificial-intelligence-kioxia-federal-reserve-semiconductor-stocks--24390650.html)
+- [The Edge — Asia wrap / Taiex −5.07%](https://edgeconsultancykw.com/asia-market-wrap-7-december-2026/)
 - [Fed — FOMC calendars (Dec 8–9)](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)
 - [Orbit Economics — SPCX lockup Dec 8](https://orbiteconomics.com/spacex-lockup-schedule/)
-- [UHC — Fairview MA network exit Jan 1 2027](https://www.uhc.com/fairview)
-- [Healthcare Dive — MA Stars lawsuit tracker](https://www.healthcaredive.com/news/medicare-advantage-star-ratings-lawsuits-tracker/875839/)
-- [Yahoo Finance — sectors / cocoa / rates / holdings](https://finance.yahoo.com/)
+- [StockAnalysis — MU / NVDA / TSLA statistics](https://stockanalysis.com/)
+- [Yahoo Finance — sectors / futures / rates / holdings](https://finance.yahoo.com/)

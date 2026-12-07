@@ -1,6 +1,6 @@
 # Valuation bands — forward P/S house metric
 
-**As-of:** 2026-08-19 (ET) · **Refresh:** monthly, or when consensus sales/EPS jump  
+**As-of:** 2026-12-07 (ET) · **Refresh:** monthly, or when consensus sales/EPS jump  
 **Owner policy:** `rules.md` → Valuation bands. Daily briefs copy the table; do not invent new band rules.
 
 ## Method
@@ -13,7 +13,7 @@
   - **High** — closer to max than 75% of the range  
 - **Filter (required):** forward P/E vs own history (same Low/Mid/High). **Low fwd P/S does not clear valuation** if fwd P/E is **High** (or N/M with a broken margin story).
 - **SPCX:** both P/S and P/E are **N/A**. Broker labels the line SpaceX (qty updated 2026-12-06). Use vs ARKX/UFO until a filing confirms operating equity vs a fund.
-- **NVDA / MU:** ranges not cached on the 2026-12-06 book change. Do not invent spots; pull them on the next monthly refresh before using the average-down gate.
+- **NVDA:** fwd spots refreshed 2026-12-07; historical P/S min/max still **pending** — Gate stays **No** until ranges are cached.
 
 Low band = **valuation evidence** for the Average-down gate only. Not a buy signal.
 
@@ -22,13 +22,13 @@ Low band = **valuation evidence** for the Average-down gate only. Not a buy sign
 | Ticker | Fwd P/S spot | P/S range (min–max) | P/S band | Fwd P/E spot | P/E range note | P/E band | Gate (P/S Low **and** P/E ≠ High) |
 |--------|--------------|---------------------|----------|--------------|----------------|----------|-----------------------------------|
 | SPCX | n/a | n/a | n/a | n/a | n/a | n/a | n/a — theme relative only |
-| MU | pending | pending | pending | pending | not cached at 2026-12-06 book change | pending | No — bands pending |
-| TSLA | 12.33 | 1.42–30.25 (10y GF) | **Mid** | 174.74 | structurally elevated | **High** | No |
-| NVDA | pending | pending | pending | pending | not cached at 2026-12-06 book change | pending | No — bands pending |
+| MU | 2.98 | 1.17–18.98 (10y GF trailing proxy) | **Low** | 3.80 | trailing PE 2.5–166.02 (10y GF) | **Low** | Valuation Yes — **size/bands block** |
+| TSLA | 13.77 | 1.42–30.25 (10y GF) | **Mid** | 169.38 | structurally elevated | **High** | No |
+| NVDA | 5.25 | pending | pending | 8.95 | range not cached | pending | No — bands pending |
 
-**Sources (ranges):** [GuruFocus TSLA P/S](https://www.gurufocus.com/term/ps-ratio/TSLA). MU and NVDA ranges are not cached yet.  
-**Sources (spot):** [StockAnalysis](https://stockanalysis.com/) statistics pages, TSLA spot 2026-08-19. Re-pull TSLA with MU and NVDA on the next refresh.
+**Sources (ranges):** [GuruFocus TSLA P/S](https://www.gurufocus.com/term/ps-ratio/TSLA); [GuruFocus MU P/S](https://www.gurufocus.com/term/ps-ratio/MU); [GuruFocus MU P/E](https://www.gurufocus.com/term/pettm/MU). NVDA range still pending.  
+**Sources (spot):** [StockAnalysis MU](https://stockanalysis.com/stocks/mu/statistics/), [NVDA](https://stockanalysis.com/stocks/nvda/statistics/), [TSLA](https://stockanalysis.com/stocks/tsla/statistics/) — spots as-of 2026-12-07.
 
 ## Next monthly refresh
 
-Re-pull GuruFocus/MacroTrends min/max and StockAnalysis forward P/S + forward P/E for **NVDA, MU, and TSLA**. Leave SPCX n/a unless the owner confirms a fund structure with a measurable premium/discount.
+Cache NVDA GuruFocus/MacroTrends trailing P/S and P/E min/max. Re-check MU/TSLA spots after the next consensus jump or MU earnings (**Dec 17**). Leave SPCX n/a unless the owner confirms a fund structure with a measurable premium/discount.
