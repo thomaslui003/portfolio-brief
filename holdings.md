@@ -1,25 +1,25 @@
 # Holdings
 
 Qty and cost from last broker snapshot; Price / MV / Weight / P&L refreshed from Yahoo each run.
-**Marks as-of:** 2026-12-09 · **Qty/cost as-of:** 2026-12-06 · Currency: USD · Total MV ≈ **$30,397**
+**Marks as-of:** 2026-12-10 · **Qty/cost as-of:** 2026-12-06 · Currency: USD · Total MV ≈ **$32,029**
 
 | Ticker | Name | Qty | Price | Cost/sh | MV ($) | Weight | P&L vs cost | Tags | Thesis (1 line) | Kill / review if |
 |--------|------|-----|-------|---------|--------|--------|-------------|------|-----------------|------------------|
-| SPCX | SpaceX | 99 | 132.43 | 141.414 | 13,110.57 | 43.1% | −6.4% | space, thematic, high-beta, US | Broker-labeled SpaceX line; largest weight — multiples n/a until the listing is confirmed | Instrument-identity break, or theme failure while the line is still through the hard single-name band |
-| MU | Micron Technology | 16 | 687.04 | 782.712 | 10,992.64 | 36.2% | −12.2% | semiconductors, memory, cyclical, US | Memory / HBM cycle exposure; large line and underwater vs cost | Memory-price downturn or HBM share loss while the line is still above the hard single-name band |
-| TSLA | Tesla | 10.179 | 360.22 | 399.316 | 3,666.68 | 12.1% | −9.8% | auto, EV, tech-adjacent, high-beta, US | Optional auto / AI growth; satellite next to SPCX and MU | Repeated delivery misses + margin collapse without an offsetting energy/AI story |
-| NVDA | NVIDIA | 20 | 131.37 | 165.79 | 2,627.40 | 8.6% | −20.8% | semiconductors, AI, technology, US, large-cap | AI accelerator franchise; smaller line beside MU | Guide-down or accelerator share loss that breaks the AI-compute case |
+| SPCX | SpaceX | 99 | 140.49 | 141.414 | 13,908.51 | 43.4% | −0.7% | space, thematic, high-beta, US | Broker-labeled SpaceX line; largest weight — multiples n/a until the listing is confirmed | Instrument-identity break, or theme failure while the line is still through the hard single-name band |
+| MU | Micron Technology | 16 | 744.38 | 782.712 | 11,910.00 | 37.2% | −4.9% | semiconductors, memory, cyclical, US | Memory / HBM cycle exposure; large line and underwater vs cost | Memory-price downturn or HBM share loss while the line is still above the hard single-name band |
+| TSLA | Tesla | 10.179 | 351.15 | 399.316 | 3,574.36 | 11.2% | −12.1% | auto, EV, tech-adjacent, high-beta, US | Optional auto / AI growth; satellite next to SPCX and MU | Repeated delivery misses + margin collapse without an offsetting energy/AI story |
+| NVDA | NVIDIA | 20 | 131.80 | 165.79 | 2,636.00 | 8.2% | −20.5% | semiconductors, AI, technology, US, large-cap | AI accelerator franchise; smaller line beside MU | Guide-down or accelerator share loss that breaks the AI-compute case |
 
 ## Portfolio notes
 
-- **Largest weights:** SPCX, MU, TSLA (~91% combined) — SPCX and MU are each through the hard single-name band (25%).
+- **Largest weights:** SPCX, MU, TSLA (~92% combined) — SPCX and MU are each through the hard single-name band (25%).
 - **Semiconductors:** NVDA + MU (~45%) — accelerators + memory; this sleeve uses the 35% cyclical soft band.
 - **High-beta / thematic:** TSLA + SPCX (~55%) — above the 20% thematic soft max.
 - **SPCX & MU & TSLA & NVDA** are underwater vs cost — average-down only if `rules.md` Average-down gate passes (fwd P/S band + P/E filter + thesis + risk bands).
 - **Cash (broker, outside weights):** $27,160.85 US. Not included in MV or weights.
 - **Excluded:** NBIS Dec 18 2026 $200 call (2 contracts, shown MV $18.42) — owner instructed this option out of the book.
 - **SPCX** — broker labels this line **SpaceX** (qty 99, cost 141.414), replacing the prior 10-share lot. P/S and P/E stay **n/a** until a filing confirms operating equity vs a fund. Until then: theme relative vs ARKX/UFO only.
-- **Valuation house metric:** forward P/S vs own history (`valuation.md` + `rules.md` Valuation bands). P/E filter required. Low P/S ≠ buy. MU trailing-proxy range cached; spots refreshed 2026-12-09; NVDA range still pending.
+- **Valuation house metric:** forward P/S vs own history (`valuation.md` + `rules.md` Valuation bands). P/E filter required. Low P/S ≠ buy. MU trailing-proxy range cached; spots refreshed 2026-12-10; NVDA range still pending.
 
 ## Peers & leading indicators (agent must-check)
 
