@@ -1,6 +1,6 @@
 # Valuation bands — forward P/S house metric
 
-**As-of:** 2026-12-15 (ET) · **Refresh:** monthly, or when consensus sales/EPS jump  
+**As-of:** 2026-12-16 (ET) · **Refresh:** monthly, or when consensus sales/EPS jump  
 **Owner policy:** `rules.md` → Valuation bands. Daily briefs copy the table; do not invent new band rules.
 
 ## Method
@@ -22,13 +22,13 @@ Low band = **valuation evidence** for the Average-down gate only. Not a buy sign
 | Ticker | Fwd P/S spot | P/S range (min–max) | P/S band | Fwd P/E spot | P/E range note | P/E band | Gate (P/S Low **and** P/E ≠ High) |
 |--------|--------------|---------------------|----------|--------------|----------------|----------|-----------------------------------|
 | SPCX | n/a | n/a | n/a | n/a | n/a | n/a | n/a — theme relative only |
-| MU | 3.04 | 1.17–18.98 (10y GF trailing proxy) | **Low** | 4.41 | trailing PE 2.5–166.02 (10y GF) | **Low** | Valuation Yes — **size/bands block** |
-| TSLA | 12.16 | 1.42–30.25 (10y GF) | **Mid** | 174.56 | structurally elevated | **High** | No |
-| NVDA | 4.66 | pending | pending | 8.53 | range not cached | pending | No — bands pending |
+| MU | 3.06 | 1.17–18.98 (10y GF trailing proxy) | **Low** | 4.53 | trailing PE 2.5–166.02 (10y GF) | **Low** | Valuation Yes — **size/bands block** |
+| TSLA | 12.26 | 1.42–30.25 (10y GF) | **Mid** | 170.68 | structurally elevated | **High** | No |
+| NVDA | 4.49 | pending | pending | 8.54 | range not cached | pending | No — bands pending |
 
 **Sources (ranges):** [GuruFocus TSLA P/S](https://www.gurufocus.com/term/ps-ratio/TSLA); [GuruFocus MU P/S](https://www.gurufocus.com/term/ps-ratio/MU); [GuruFocus MU P/E](https://www.gurufocus.com/term/pettm/MU). NVDA range still pending.  
-**Sources (spot):** [StockAnalysis MU](https://stockanalysis.com/stocks/mu/statistics/), [NVDA](https://stockanalysis.com/stocks/nvda/statistics/), [TSLA](https://stockanalysis.com/stocks/tsla/statistics/) — spots as-of 2026-12-15.
+**Sources (spot):** [StockAnalysis MU](https://stockanalysis.com/stocks/mu/statistics/), [NVDA](https://stockanalysis.com/stocks/nvda/statistics/), [TSLA](https://stockanalysis.com/stocks/tsla/statistics/) — spots as-of 2026-12-16.
 
 ## Next monthly refresh
 
-Cache NVDA GuruFocus/MacroTrends trailing P/S and P/E min/max. Re-check MU/TSLA spots after the next consensus jump or MU earnings (**Dec 17**). Leave SPCX n/a unless the owner confirms a fund structure with a measurable premium/discount.
+Cache NVDA GuruFocus/MacroTrends trailing P/S and P/E min/max. Re-check MU/TSLA spots after MU earnings (**Dec 17**) or the next consensus jump. Leave SPCX n/a unless the owner confirms a fund structure with a measurable premium/discount.
