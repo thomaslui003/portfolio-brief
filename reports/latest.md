@@ -1,160 +1,158 @@
-# Portfolio brief — 2026-12-16
+# Portfolio brief — 2026-12-17
 
 > Not investment advice. Research and decision-support only. Verify prices, filings, and news before acting.
 
-**Session:** US cash **open** (Wed). Marks as-of **2026-12-16** Yahoo; Qty/cost as-of **2026-12-06**. Premarket % table = **session % vs Tue Dec 15 close** for holdings; futures = continuous % vs prior settle (MarketVeo/Yahoo). Money-flow table = last cash session **Tue Dec 15**. **Retail sales printed 8:30 ET**; **flash PMI due 9:45 ET**; **MU Dec 17 AMC** + **Lutnick Senate Banking** still ahead.
+**Session:** US cash **open** (Thu). Marks as-of **2026-12-17** Yahoo; Qty/cost as-of **2026-12-06**. Premarket % table = **session % vs Wed Dec 16 close** for holdings; futures = continuous % vs prior settle (MarketVeo). Money-flow table = last cash session **Wed Dec 16**. **Claims/housing printed 8:30 ET**; **Lutnick hearing underway 9:00 ET**; **MU AMC** + **Freddie noon** still ahead; pending home sales due **10:00 ET**.
 
 ## Market regime (US + Asia/HK overnight)
 
-- **US open:** NQ-led bounce after Tue washout that put Dow/Nasdaq into **2026 red**; S&P still barely green YTD; VIX mid-**20s**; 10y ~**4.87%**; WTI ~**$78** ([Yahoo live](https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html); [Investopedia](https://www.investopedia.com/stock-market-today-dow-jones-today-s-and-p-500-nasdaq-12162026-12383696); [CNBC](https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html)).
-- **Asia/HK (Wed):** Nikkei **58,033.11 (−0.28%)**; Kospi **5,039.69 (+0.59%)**; HSI **21,956.81 (−0.77%)**; Shanghai **3,622.14 (−0.15%)** — mixed; SK Hynix/Samsung bid while HK soft ([AP](https://apnews.com/article/stock-markets-ai-earnings-oil-d65efabbc76f71cb4bac8486137c0aaf); [AFP](https://www.afp.com/en/asian-stocks-extend-selling-traders-eye-more-rate-hikes)).
-- **Retail sales (Nov, 8:30 ET):** headline **unchanged** MoM / **+6.2% YoY**; ex-gas **+0.5%**; gas stations **−5.3%** (price, not volume story) ([Census](https://www.census.gov/retail/sales.html); [AP](https://apnews.com/article/retail-sales-economy-inflation-0af8eb936993c334f83d380ce24efb1c)).
-- **Policy / AI finance:** Post–Fed hike + sticky PPI digest still the rate anchor; chip bounce is repair into Thu catalysts, not a cleared AI-funding narrative ([CNBC](https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html)).
+- **US open:** NQ/ES-led second-day AI repair; Dow still red YTD; 10y ~**4.95%**; VIX ~**22**; WTI ~**$80** ([Yahoo live](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html); [Investopedia](https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12172026-12388793); [CNBC](https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html)).
+- **Asia/HK (Thu):** Nikkei **59,765.96 (+2.99%)**; Kospi **5,153.66 (+2.26%)**; HSI **21,872.67 (−0.38%)**; Shanghai **3,616.04 (−0.17%)** — chip rebound (SK Hynix/Samsung/TSMC) while HK soft ([AP](https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab); [Al Jazeera](https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom)).
+- **Labor / housing (8:30 ET):** initial claims **181k** (vs ~**194k** cons.; prior **195k**); continuing **1,683k**; housing starts/permits soft at **1.191M** ([AP](https://apnews.com/article/unemployment-benefits-layoffs-employees-economy-5580b6db038c91dcd77b3406cb38111a); [Finviz calendar](https://finviz.com/calendar/economic?dateFrom=2026-12-16)).
+- **Policy / AI:** ECB **+25 bp** to **2.75%** overnight; Lutnick export-control hearing is the live US catalyst into MU AMC ([Yahoo live](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html); [Senate Banking](https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/)).
 
 ## US premarket
 
-Cash open; futures vs prior settle (MarketVeo); holdings = session % vs Tue close (Yahoo). Book: **MU** gaps hard into Thu print; **NVDA** bounces but still peer-lag on the AI/oversight tape; **SPCX** mild green vs softer theme peers; **TSLA** soft after EU yes.
+Cash open; futures vs prior settle (MarketVeo); holdings = session % vs Wed close (Yahoo). Book: **NVDA** leads the chip rebound into Lutnick; **MU** green but lagging **WDC** into AMC; **TSLA** outruns auto peers; **SPCX** mild green into Starship Dec 20.
 
 | Symbol | Name | Premarket % |
 |--------|------|-------------|
-| ES | S&P 500 futures | +0.57 |
-| NQ | Nasdaq 100 futures | +1.43 |
-| YM | Dow futures | -0.11 |
-| RTY | Russell 2000 futures | +1.05 |
-| SPCX | SpaceX | +1.03 |
-| MU | Micron Technology | +6.79 |
-| TSLA | Tesla | -0.49 |
-| NVDA | NVIDIA | +3.19 |
+| ES | S&P 500 futures | +1.18 |
+| NQ | Nasdaq 100 futures | +1.73 |
+| YM | Dow futures | +0.55 |
+| RTY | Russell 2000 futures | +0.68 |
+| SPCX | SpaceX | +1.22 |
+| MU | Micron Technology | +2.13 |
+| TSLA | Tesla | +2.84 |
+| NVDA | NVIDIA | +6.85 |
 
 ## Money flow / sector rotation
 
-Last cash session **Tue Dec 15** (Yahoo dated closes). Wed open not in the table.
+Last cash session **Wed Dec 16** (Yahoo dated closes). Thu open not in the table.
 
-- **Leaders (Tue, least red):** **XLRE (Real Estate) −0.07%**; **XLU (Utilities) −0.62%**; **XLC (Communication Services) −0.77%** / **XLK (Technology) −0.78%**.
-- **Laggards (Tue):** **XLE (Energy) −2.26%**; **XLB (Materials) −2.24%**; **XLI (Industrials) −1.83%**; **XLF (Financials) −1.58%**.
-- **~5-day:** Broad soft — **XLE −9.10%**, **XLF −6.32%**, **XLB −6.12%**; book sleeves **XLK −4.73%**, **XLY −3.01%**, **SMH −3.15%**.
-- **Style (Tue):** **IWF (growth) −1.09%** / **IWD (value) −1.91%** / **IWM (small caps) −1.67%**.
+- **Leaders (Wed):** **XLK (Technology) +2.99%**; **XLC (Communication Services) +0.73%**; **XLF (Financials) +0.68%**; **XLI (Industrials) +0.58%** / **XLRE (Real Estate) +0.57%**.
+- **Laggards (Wed):** **XLY (Consumer Discretionary) −0.29%**; **XLP (Consumer Staples) −0.20%**; **XLB (Materials) −0.13%**.
+- **~5-day:** Still soft — **XLE (Energy) −8.96%**, **XLB −7.42%**, **XLF −5.39%**; book sleeves **XLK −2.69%**, **XLY −2.90%** (SMH context **−0.80%** after Wed’s **+5.54%**).
+- **Style (Wed):** **IWF (growth) +1.90%** / **IWD (value) +0.34%** / **IWM (small caps) +0.77%**.
 - **Fund flows:** No sourced ETF flow print — **price leadership only**.
-- **Book map:** Tue risk-off hit cyclicals hardest; XLK/SMH were relatively less bad but still red — Wed MU/NQ bounce is pre-print repair, not confirmed money returning to the AI sleeve.
+- **Book map:** Wed money returned to XLK/SMH after the early-week washout — favors the semis sleeve on tape, not on size rules; high-beta/theme still crowded vs soft **20%** band.
 
 | ETF | Sector | 1D % | ~5D % |
 |-----|--------|------|-------|
-| XLY | Consumer Discretionary | -1.53 | -3.01 |
-| XLP | Consumer Staples | -1.29 | -4.44 |
-| XLE | Energy | -2.26 | -9.10 |
-| XLF | Financials | -1.58 | -6.32 |
-| XLV | Health Care | -1.41 | -4.98 |
-| XLI | Industrials | -1.83 | -4.55 |
-| XLB | Materials | -2.24 | -6.12 |
-| XLRE | Real Estate | -0.07 | -1.27 |
-| XLK | Technology | -0.78 | -4.73 |
-| XLU | Utilities | -0.62 | -4.19 |
-| XLC | Communication Services | -0.77 | -3.36 |
+| XLY | Consumer Discretionary | -0.29 | -2.90 |
+| XLP | Consumer Staples | -0.20 | -4.02 |
+| XLE | Energy | +0.40 | -8.96 |
+| XLF | Financials | +0.68 | -5.39 |
+| XLV | Health Care | +0.26 | -4.06 |
+| XLI | Industrials | +0.58 | -5.02 |
+| XLB | Materials | -0.13 | -7.42 |
+| XLRE | Real Estate | +0.57 | -1.00 |
+| XLK | Technology | +2.99 | -2.69 |
+| XLU | Utilities | +0.17 | -4.03 |
+| XLC | Communication Services | +0.73 | -2.28 |
 
 ## Valuation bands (fwd P/S house metric)
 
 | Ticker | Fwd P/S | P/S min | P/S max | P/S band | Fwd P/E | P/E band | Gate |
 |--------|---------|---------|---------|----------|---------|----------|------|
 | SPCX | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| MU | 3.06 | 1.17 | 18.98 | Low | 4.53 | Low | No — size/bands |
-| TSLA | 12.26 | 1.42 | 30.25 | Mid | 170.68 | High | No — Mid/High |
-| NVDA | 4.49 | pending | pending | pending | 8.54 | pending | No — bands pending |
+| MU | 3.30 | 1.17 | 18.98 | Low | 4.66 | Low | No — size/bands |
+| TSLA | 12.17 | 1.42 | 30.25 | Mid | 175.45 | High | No — Mid/High |
+| NVDA | 4.65 | pending | pending | pending | 9.16 | pending | No — bands pending |
 
-Method: MU/TSLA/NVDA spots [StockAnalysis](https://stockanalysis.com/) 2026-12-16; MU/TSLA ranges GuruFocus **trailing proxy**; NVDA range still pending (`valuation.md`).
+Method: MU/TSLA/NVDA spots [StockAnalysis](https://stockanalysis.com/) 2026-12-17; MU/TSLA ranges GuruFocus **trailing proxy**; NVDA range still pending (`valuation.md`).
 
 ## Portfolio health (quant lens)
 
-- **Bands:** SPCX **44.1%** / MU **37.6%** both through hard single-name **25%**; top-3 SPCX/MU/TSLA ~**93%** (≫ soft **60%**); semis NVDA+MU ~**45%** (soft **35%**); high-beta TSLA+SPCX ~**55%** (soft **20%**). MV ≈ **$33,784**.
-- **Underwater vs cost:** TSLA **−8.8%**, NVDA **−25.6%**; SPCX **+6.4%** / MU **+1.5%** vs cost.
-- **Peer divergences:** **NVDA** still lags **AMD/AVGO** on the bounce (oversight/China idio). **MU** co-moves with **WDC** into the print. **SPCX** leads soft ARKX/UFO. **TSLA** soft vs flat GM after EU yes.
-- **Average-down gate:** **Fails** for all names (size/clusters; TSLA Mid/High; NVDA bands pending; SPCX n/a; event-blind into Dec 17).
+- **Bands:** SPCX **43.0%** / MU **38.1%** both through hard single-name **25%**; top-3 SPCX/MU/TSLA ~**92%** (≫ soft **60%**); semis NVDA+MU ~**46%** (soft **35%**); high-beta TSLA+SPCX ~**54%** (soft **20%**). MV ≈ **$34,212**.
+- **Underwater vs cost:** TSLA **−6.5%**, NVDA **−20.4%**; SPCX **+5.2%** / MU **+4.2%** vs cost.
+- **Peer divergences:** **MU** lags **WDC** into the print; **NVDA** leads **AVGO** on the rebound (AMD co-moves); **TSLA** leads soft **GM/F**; **SPCX** mild lag vs ARKX/UFO.
+- **Average-down gate:** **Fails** for all names (size/clusters; TSLA Mid/High; NVDA bands pending; SPCX n/a; event-blind into AMC/hearing).
 
 ## Leading indicators (book map)
 
-- **MU / memory:** NAND contract soft into Thu AMC vs HBM largely committed for 2027 / higher pricing; street guide ~**$61.5B ±$1.5B** / ~**$38** EPS ([TrendForce](https://www.trendforce.com/news/2026/12/11/news-micron-earnings-preview-weakening-nand-prices-challenge-managements-tight-supply-outlook-for-2027-28/); [S&P Global](https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/micron-a-look-at-memory-ahead-of-q1-2027-earning)).
-- **NVDA / China + oversight:** Compliant-SKU China halt still live into Lutnick **Dec 17 9:00 AM ET**; bipartisan pressure to revoke/suspend licenses ([CNBC/Reuters](https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html); [WaPo](https://www.washingtonpost.com/technology/2026/12/14/senators-will-demand-lutnick-launch-crackdown-nvidia-chip-exports/); [Senate Banking](https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/)).
-- **TSLA / EU Assisted Driving:** TCMV yes already printed; Commission implementing decision + HW4/AI4 scope still pending — no new KPI print today.
-- **SPCX / theme + Starship:** Unlock digest continues without a visible dump; Colossus next-step permits still pending; Starship Flight **16** targeted **Dec 20** (dual catch attempt) ([Yahoo/GuruFocus](https://finance.yahoo.com/markets/stocks/articles/two-big-dates-could-move-111149035.html); [TipRanks](https://www.tipranks.com/news/spacex-stock-colossus-3-approval-tesla-merger-fallout-and-share-unlock-all-you-need-to-know)).
-- **Freddie PMMS:** last print Thu Dec 10 — next noon ET Thursday.
+- **MU / memory:** Wed **Apple ~$8.5B** US memory build deal into AMC; street/company guide ~**$61.5B ±$1.5B** / ~**$38** EPS / ~**86%** GM; NAND contract soft vs HBM largely committed for 2027 ([CNBC](https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html); [FXStreet](https://www.fxstreet.com/news/micron-earnings-put-ai-memory-demand-and-pricing-in-focus-202612170713); [TrendForce](https://www.trendforce.com/news/2026/12/11/news-micron-earnings-preview-weakening-nand-prices-challenge-managements-tight-supply-outlook-for-2027-28/)).
+- **NVDA / China + oversight:** Lutnick **9:00 AM ET** live; China compliant-SKU halt + bipartisan license-pressure still open ([Senate Banking](https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/); [CNBC](https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html)).
+- **TSLA / EU Assisted Driving:** TCMV yes already printed; Commission implementing decision still pending — no new KPI print today.
+- **SPCX / theme + Starship:** FAA license update for Flight **16** dual-catch targeted **Dec 20** (~4:00 pm ET window); Colossus next-step permits still pending ([Yahoo](https://finance.yahoo.com/markets/stocks/articles/spcx-stock-edges-higher-faa-225630039.html)).
+- **Macro KPI:** Dec flash PMI **printed Wed** — composite **51.3** (Nov **53.7**); mfg output **49.2**; Freddie PMMS due **noon ET** ([S&P Global](https://www.pmi.spglobal.com/Public/Home/PressRelease/9e5e9db6495843b681ec4d76ec8be53c); [Freddie Mac](https://www.freddiemac.com/pmms)).
 
 ## What needs attention today
 
-- **Dec 17 cluster** — MU earnings AMC + Lutnick export-control hearing; event-blind for adds.
-- **MU pre-print squeeze** — large green open into a binary guide (NAND soft vs HBM tight); size already through hard band.
-- **NVDA China halt / license pressure** — Review into Thursday testimony (see KPI).
+- **Dec 17 binary pair** — Lutnick hearing (live) + MU AMC guide; event-blind for adds.
+- **MU into print** — Apple deal + soft NAND vs HBM tight-supply; size already through hard band.
+- **NVDA China / license tape** — Review until hearing headlines clarify duration/scope (see KPI).
 - **Concentration Review** — SPCX/MU still through hard **25%**; semis and high-beta sleeves still far through soft bands.
-- Quiet Hold on size: Wed chip bounce + flat retail do not clear Gates; flash PMI **9:45 ET** is tape noise unless it violently reprices rates.
+- Quiet Hold on size: claims soft-hire / housing soft do not clear Gates; flash PMI slowdown already printed (see KPI).
 
 ## Position ratings (dual lens)
 
 | Ticker | Quant | Fundamental | Net | Note (≤12 words) |
 |--------|-------|-------------|-----|------------------|
-| SPCX | Review | Watch | Review | Hard size; unlock + Colossus digest |
-| MU | Review | Watch | Review | Hard size; NAND soft into Dec 17 |
-| TSLA | Watch | Hold | Watch | EU yes printed; Mid/High Gate intact |
-| NVDA | Watch | Review | Review | China halt + Lutnick Dec 17 |
+| SPCX | Review | Watch | Review | Hard size; Starship Dec 20 Watch |
+| MU | Review | Watch | Review | Hard size; AMC guide binary |
+| TSLA | Watch | Hold | Watch | EU yes digest; Mid/High Gate |
+| NVDA | Watch | Review | Review | Lutnick live; China halt open |
 
 ## Position notes (fundamental lens)
 
 ### MU — Low/Low still blocked by size + print
-Fwd P/S Low + fwd P/E Low is valuation evidence only; Wed’s gap does not clear hard single-name/semis bands or the event-blind rule into AMC ([StockAnalysis](https://stockanalysis.com/stocks/mu/statistics/); [TrendForce](https://www.trendforce.com/news/2026/12/11/news-micron-earnings-preview-weakening-nand-prices-challenge-managements-tight-supply-outlook-for-2027-28/)).
+Fwd P/S Low + fwd P/E Low is valuation evidence only; Wed’s Apple deal and today’s gap do not clear hard single-name/semis bands or the event-blind rule into AMC ([StockAnalysis](https://stockanalysis.com/stocks/mu/statistics/); [CNBC](https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html)).
 
-### NVDA — China pause into Lutnick
-Compliant-SKU suspension plus bipartisan license-crackdown asks keep Fundamental on **Review** until duration/scope clarify; US/datacenter thesis not killed on today’s bounce alone ([CNBC/Reuters](https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html); [WaPo](https://www.washingtonpost.com/technology/2026/12/14/senators-will-demand-lutnick-launch-crackdown-nvidia-chip-exports/)).
+### NVDA — hearing day, China pause still live
+Lutnick testimony plus the Dec 15 compliant-SKU halt keep Fundamental on **Review** until diversion/license language clarifies; US/datacenter thesis not killed by today’s bounce alone ([CNBC](https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html); [CNBC/Reuters halt](https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html)).
 
-### SPCX — theme lead, size binding
-Leads soft ARKX/UFO into Starship Dec 20; Colossus next-step permits + hard size still block Add.
+### SPCX — Starship window, size binding
+Theme co-moves with soft ARKX/UFO into Dec 20 dual-catch; hard size still blocks Add.
 
 ### TSLA — quiet after EU yes
-No new kill-edge; Mid/High + high-beta sleeve keep Gate closed. GM/F co-move soft — no material divergence.
+No new kill-edge; Mid/High + high-beta sleeve keep Gate closed. Session lead vs GM/F is tape, not a thesis change.
 
 ## Portfolio recommendation (book-level)
 
-**[Hold policy]** through **MU/Lutnick Dec 17**, with **SPCX/MU/NVDA Review** on hard size and China/oversight tape. Why: Wed’s chip bounce and flat retail ease optics but do not clear size/band Gates (see health + valuation), and tomorrow’s binary pair keeps adds event-blind. Falsifier: clean MU guide *and* quieter Lutnick/China tone *and* owner trims into soft bands — otherwise stance stays Hold policy / Review. Sleeve tilt: none.
+**[Hold policy]** through **MU AMC + Lutnick digest**, with **SPCX/MU/NVDA Review** on hard size and China/oversight tape. Why: Thu’s chip rebound and soft claims ease optics but do not clear size/band Gates (see health + valuation), and today’s binary pair keeps adds event-blind. Falsifier: clean MU guide *and* quieter Lutnick/China tone *and* owner trims into soft bands — otherwise stance stays Hold policy / Review. Sleeve tilt: none.
 
 ## Ranked suggestions (max 3)
 
-1. **[Hold policy]** No size adds into the Dec 17 MU earnings + Lutnick oversight overlap. Evidence: valuation Gate column + calendar catalysts. Confidence: **High**. Falsifier: XLK/SMH lead with VIX compressing *and* owner confirms intentional overweight inside soft bands.
+1. **[Hold policy]** No size adds into the Lutnick hearing + MU AMC overlap. Evidence: valuation Gate column + calendar catalysts. Confidence: **High**. Falsifier: XLK/SMH lead with VIX compressing *and* owner confirms intentional overweight inside soft bands.
 
-2. **[Review]** SPCX/MU hard single-name breaches plus NVDA China-halt / license-pressure tape — re-check size and China-revenue assumptions before Thu. Evidence: Portfolio health weights; CNBC/Reuters + WaPo license asks. Confidence: **High**. Falsifier: owner confirms intentional overweight *and* China pause proves short/narrow with no new diversion escalation.
+2. **[Review]** SPCX/MU hard single-name breaches plus NVDA China-halt / Lutnick testimony — re-check size and China-revenue assumptions after the hearing. Evidence: Portfolio health weights; Senate Banking calendar + CNBC hearing coverage. Confidence: **High**. Falsifier: owner confirms intentional overweight *and* hearing clarifies short/narrow China pause with no new diversion escalation.
 
-3. **[Watch]** MU Dec 17 AMC guide (NAND soft vs HBM tight-supply) paired with Lutnick hearing headlines — not today’s retail print or flash PMI. Evidence: TrendForce NAND preview + Senate Banking calendar. Confidence: **Med**. Falsifier: MU holds tight-supply / HBM narrative *and* Lutnick session without new Entity List / diversion escalation.
+3. **[Watch]** MU AMC guide (NAND soft vs HBM tight-supply / 2027–28 commitments) plus post-hearing headlines — not today’s claims print or Freddie noon alone. Evidence: FXStreet/TrendForce preview + Senate Banking. Confidence: **Med**. Falsifier: MU holds tight-supply / HBM narrative *and* Lutnick session without new Entity List / diversion escalation.
 
 ## Explicit non-actions
 
-- Do not treat MU Low/Low, Wed MU/NQ bounce, TSLA EU yes, or SPCX Starship targeting as average-down clearance while hard size bands are breached.
-- Do not size-tilt semis/high-beta on pre-print gap alone after Tue XLK/SMH soft close.
+- Do not treat MU Low/Low, Wed Apple deal, Thu chip bounce, or SPCX Starship targeting as average-down clearance while hard size bands are breached.
+- Do not size-tilt semis/high-beta on hearing-day rebound alone after early-week XLK/SMH washout.
 
 ## Delta vs yesterday
 
-- **Retail sales printed** flat headline / ex-gas firm; Asia mixed (Kospi green, HSI/Nikkei soft) after Tue chip soft.
-- **MU flipped green vs cost**; Wed session gap hard into Thu print while NVDA still lags AMD/AVGO on the bounce.
-- **Valuation spots refreshed** — Gates unchanged on size/bands; Starship Flight 16 **Dec 20** now on the SPCX Watch list.
+- **Flash PMI printed** soft (composite **51.3**); claims **181k** / soft housing starts printed this morning; Asia flipped to Nikkei/Kospi chip bid while HSI soft.
+- **MU Apple deal** + second-day SMH/XLK repair; NVDA now **leads** AVGO on the bounce (was lagging Wed).
+- **Valuation spots refreshed** — Gates unchanged on size/bands; Lutnick hearing now **live**; Starship Dec 20 still the SPCX Watch.
 
 ## Open questions for next run
 
-1. Does MU’s Dec 17 guide confirm NAND soft as margin risk, or hold the tight-supply / HBM narrative?
+1. Does MU’s Dec 17 guide confirm NAND soft as margin risk, or hold the tight-supply / HBM / 2028-commitment narrative?
 2. Any sourced follow-up from Lutnick’s Dec 17 appearance — and does NVDA’s China pause duration/scope change the Watch?
-3. Did today’s 9:45 ET flash PMI print in a way that materially reprices the hike path into Freddie/claims Thursday?
+3. Did Freddie’s noon PMMS print move the rate/housing tone enough to matter for risk appetite into Starship Dec 20?
 
 ## Sources
 
 - [Yahoo — markets / futures / sectors / holdings](https://finance.yahoo.com/)
-- [Yahoo live — Wed open / NVDA / MU](https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html)
-- [Investopedia — Wed futures / YTD washout](https://www.investopedia.com/stock-market-today-dow-jones-today-s-and-p-500-nasdaq-12162026-12383696)
-- [CNBC — Wed live / AI trade](https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html)
+- [Yahoo live — Thu open / Lutnick / MU](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html)
+- [Investopedia — Thu futures / chip rebound](https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12172026-12388793)
+- [CNBC — Lutnick hearing / chip rebound](https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html)
 - [MarketVeo — index futures vs prior settle](https://marketveo.com/futures/)
-- [AP — Asia Wed wrap](https://apnews.com/article/stock-markets-ai-earnings-oil-d65efabbc76f71cb4bac8486137c0aaf)
-- [AFP — Asia Wed selling](https://www.afp.com/en/asian-stocks-extend-selling-traders-eye-more-rate-hikes)
-- [Census — Nov retail sales](https://www.census.gov/retail/sales.html)
-- [AP — retail sales flat / ex-gas](https://apnews.com/article/retail-sales-economy-inflation-0af8eb936993c334f83d380ce24efb1c)
+- [AP — Asia Thu wrap / Nikkei Kospi](https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab)
+- [Al Jazeera — Asia AI rebound](https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom)
+- [AP — jobless claims 181k](https://apnews.com/article/unemployment-benefits-layoffs-employees-economy-5580b6db038c91dcd77b3406cb38111a)
+- [Finviz — housing starts / permits calendar](https://finviz.com/calendar/economic?dateFrom=2026-12-16)
+- [S&P Global — Dec flash PMI](https://www.pmi.spglobal.com/Public/Home/PressRelease/9e5e9db6495843b681ec4d76ec8be53c)
 - [StockAnalysis — MU / NVDA / TSLA statistics](https://stockanalysis.com/)
-- [TrendForce — MU NAND soft / earnings preview](https://www.trendforce.com/news/2026/12/11/news-micron-earnings-preview-weakening-nand-prices-challenge-managements-tight-supply-outlook-for-2027-28/)
-- [S&P Global — MU memory preview](https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/micron-a-look-at-memory-ahead-of-q1-2027-earning)
+- [FXStreet — MU earnings preview](https://www.fxstreet.com/news/micron-earnings-put-ai-memory-demand-and-pricing-in-focus-202612170713)
+- [TrendForce — MU NAND soft preview](https://www.trendforce.com/news/2026/12/11/news-micron-earnings-preview-weakening-nand-prices-challenge-managements-tight-supply-outlook-for-2027-28/)
 - [CNBC/Reuters — NVDA China shipment halt](https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html)
-- [WaPo — senators press Lutnick on Nvidia licenses](https://www.washingtonpost.com/technology/2026/12/14/senators-will-demand-lutnick-launch-crackdown-nvidia-chip-exports/)
 - [Senate Banking — Lutnick Dec 17 hearing](https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/)
-- [Yahoo/GuruFocus — SPCX Starship Dec 20](https://finance.yahoo.com/markets/stocks/articles/two-big-dates-could-move-111149035.html)
-- [TipRanks — SPCX Colossus 3 / unlock](https://www.tipranks.com/news/spacex-stock-colossus-3-approval-tesla-merger-fallout-and-share-unlock-all-you-need-to-know)
-- [S&P Global — Dec flash PMI schedule](https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/resilient-growth-and-stubborn-inflation-five-things-to-watch-in-the-december-pmis)
+- [Yahoo — SPCX FAA / Starship Dec 20](https://finance.yahoo.com/markets/stocks/articles/spcx-stock-edges-higher-faa-225630039.html)
 - [Freddie Mac — PMMS](https://www.freddiemac.com/pmms)
