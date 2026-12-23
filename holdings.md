@@ -1,14 +1,14 @@
 # Holdings
 
 Qty and cost from last broker snapshot; Price / MV / Weight / P&L refreshed from Yahoo each run.
-**Marks as-of:** 2026-12-22 · **Qty/cost as-of:** 2026-12-06 · Currency: USD · Total MV ≈ **$33,636**
+**Marks as-of:** 2026-12-23 · **Qty/cost as-of:** 2026-12-06 · Currency: USD · Total MV ≈ **$34,116**
 
 | Ticker | Name | Qty | Price | Cost/sh | MV ($) | Weight | P&L vs cost | Tags | Thesis (1 line) | Kill / review if |
 |--------|------|-----|-------|---------|--------|--------|-------------|------|-----------------|------------------|
-| SPCX | SpaceX | 99 | 151.06 | 141.414 | 14,954.45 | 44.5% | +6.8% | space, thematic, high-beta, US | Broker-labeled SpaceX line; largest weight — multiples n/a until the listing is confirmed | Instrument-identity break, or theme failure while the line is still through the hard single-name band |
-| MU | Micron Technology | 16 | 753.33 | 782.712 | 12,053.20 | 35.8% | −3.8% | semiconductors, memory, cyclical, US | Memory / HBM cycle exposure; large line through hard single-name band | Memory-price downturn or HBM share loss while the line is still above the hard single-name band |
-| TSLA | Tesla | 10.179 | 385.99 | 399.316 | 3,928.96 | 11.7% | −3.3% | auto, EV, tech-adjacent, high-beta, US | Optional auto / AI growth; satellite next to SPCX and MU | Repeated delivery misses + margin collapse without an offsetting energy/AI story |
-| NVDA | NVIDIA | 20 | 134.96 | 165.79 | 2,699.20 | 8.0% | −18.6% | semiconductors, AI, technology, US, large-cap | AI accelerator franchise; smaller line beside MU | Guide-down or accelerator share loss that breaks the AI-compute case |
+| SPCX | SpaceX | 99 | 153.39 | 141.414 | 15,185.62 | 44.5% | +8.5% | space, thematic, high-beta, US | Broker-labeled SpaceX line; largest weight — multiples n/a until the listing is confirmed | Instrument-identity break, or theme failure while the line is still through the hard single-name band |
+| MU | Micron Technology | 16 | 767.65 | 782.712 | 12,282.40 | 36.0% | −1.9% | semiconductors, memory, cyclical, US | Memory / HBM cycle exposure; large line through hard single-name band | Memory-price downturn or HBM share loss while the line is still above the hard single-name band |
+| TSLA | Tesla | 10.179 | 387.15 | 399.316 | 3,940.80 | 11.6% | −3.0% | auto, EV, tech-adjacent, high-beta, US | Optional auto / AI growth; satellite next to SPCX and MU | Repeated delivery misses + margin collapse without an offsetting energy/AI story |
+| NVDA | NVIDIA | 20 | 135.37 | 165.79 | 2,707.40 | 7.9% | −18.3% | semiconductors, AI, technology, US, large-cap | AI accelerator franchise; smaller line beside MU | Guide-down or accelerator share loss that breaks the AI-compute case |
 
 ## Portfolio notes
 
