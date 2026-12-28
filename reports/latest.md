@@ -1,30 +1,42 @@
-# Portfolio brief — 2026-12-25
+# Portfolio brief — 2026-12-28
 
 > Not investment advice. Research and decision-support only. Verify prices, filings, and news before acting.
 
-**Session:** Christmas Day — US cash **closed** ([Nasdaq](https://www.nasdaq.com/market-activity/stock-market-holiday-schedule); [NYSE](https://www.nyse.com/trade/hours-calendars)). Reopen **Mon Dec 28**. Marks as-of **2026-12-25** Yahoo (last cash = **Thu Dec 24** early close); Qty/cost as-of **2026-12-06**. Money-flow table = Thu Dec 24.
+**Session:** US cash **open** (Mon reopen post-Christmas). Marks as-of **2026-12-28** Yahoo (~09:30 ET); Qty/cost as-of **2026-12-06**. Premarket table = continuous futures % vs prior settle ([MarketVeo](https://www.marketveo.com/)) + holdings session % vs **Thu Dec 24** complete close (cash-open proxy). Money-flow table = last full cash **Thu Dec 24**.
 
 ## Market regime (US + Asia/HK overnight)
 
-- **US:** Closed for Christmas; last cash was Christmas Eve early close — indices finished a second winning week; 10y ~**5.03%**; VIX ~**14.8**; WTI ~**$81** ([Yahoo](https://finance.yahoo.com/); [AP](https://apnews.com/article/stocks-markets-trade-japan-china-christmas-trump-479c58d8cc02b7e8fdba1d3caa8e09d1)).
-- **Export bill:** Trump said Thu he **will sign** the Export Controls Modernization Act (“I’m not going to do a veto”) — timing still open through the **Jan 1** clock; China still threatens countermeasures ([NBC](https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312); [ABC](https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009); [Axios](https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia)).
-- **Asia/HK (Fri):** Thin Christmas tape — Nikkei **60,245.04 (−0.61%)** on chip-export caution; Shanghai **3,557.74 (−0.72%)**; **HSI / Kospi / Taiwan closed** ([AP](https://apnews.com/article/stocks-markets-trade-japan-china-christmas-trump-479c58d8cc02b7e8fdba1d3caa8e09d1); [CoinLive/Kabutan](https://www.coinlive.com/en/news-flash/1185558)).
+- **US reopen:** Overnight futures soft on Cuba “precision strike” headlines + chip-export path; into the open, ES/NQ still modestly red vs settle while cash indices mixed ([AP](https://apnews.com/article/stocks-markets-ai-trump-oil-a810c9f2147ee8a8e9b1cfc45771f3fe); [MarketVeo](https://www.marketveo.com/)).
+- **Rates/vol/oil:** 10y ~**5.02%**; VIX rebound vs Eve; WTI soft ~**$81** ([Yahoo ^TNX/^VIX/CL=F](https://finance.yahoo.com/)).
+- **Export law path:** Trump **reversed** the Eve “will sign” pledge — will **not sign** the Export Controls Modernization Act but will **let it become law** without signature (**Jan 1** clock) ([CNBC](https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html); [AP](https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d); [NBC](https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142)).
+- **Asia/HK (Mon):** Nikkei **59,947.27 (−0.49%)**; HSI **22,383.55 (−1.38%)**; Kospi **5,139.09 (−2.05%)**; Shanghai ~flat — chip-curb / retaliation tone ([Nikkei Indexes](https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12282026&idx=nk225); [Yahoo](https://finance.yahoo.com/)).
 - **Prints:** No US macro today; Freddie still **Dec 17** (next expected **Dec 31**).
 
 ## US premarket
 
-US closed — no premarket tape.
+Cash open ~09:30 ET — table uses MarketVeo continuous futures vs prior settle and holdings session % vs Dec 24 close. Book-relevant gap: **MU** hard red vs memory/semi peers; **NVDA** soft with AMD; SPCX mild green vs theme peers soft.
+
+| Symbol | Name | Premarket % |
+|--------|------|-------------|
+| ES | S&P 500 futures | -0.43 |
+| NQ | Nasdaq 100 futures | -0.64 |
+| YM | Dow futures | -0.28 |
+| RTY | Russell 2000 futures | -0.31 |
+| SPCX | SpaceX | +0.51 |
+| MU | Micron Technology | -4.12 |
+| TSLA | Tesla | -1.36 |
+| NVDA | NVIDIA | -2.14 |
 
 ## Money flow / sector rotation
 
-Last cash session **Thu Dec 24** early close (Yahoo dated closes).
+Last full cash session **Thu Dec 24** early close (Yahoo dated closes) — unchanged vs Christmas brief until today’s bar completes.
 
-- **Leaders (Thu):** **XLC (Communication Services) +1.21%**; **XLRE (Real Estate) +1.19%**; **XLF (Financials) +1.04%**.
-- **Laggards (Thu):** **XLK (Technology) +0.45%**; **XLY (Consumer Discretionary) +0.52%**; **XLI (Industrials) +0.65%** — broad bid; semis soft (**SMH −0.67%**).
-- **~5-day:** **XLC +6.22%**; **XLE +5.78%**; **XLI +3.68%**; tech lag — **XLK +1.26%**; **SMH −4.19%**.
-- **Style (Thu):** **IWD (value) +0.87%** / **IWF (growth) +0.64%** / **IWM (small caps) +0.49%**.
+- **Leaders (Thu):** **XLC (Communication Services)**; **XLRE (Real Estate)**; **XLF (Financials)**.
+- **Laggards (Thu):** **XLK (Technology)** softest SPDR; **XLY (Consumer Discretionary)**; semis soft (**SMH** red).
+- **~5-day:** Comms/energy lead; tech/semis lag.
+- **Style (Thu):** **IWD (value)** > **IWF (growth)** > **IWM (small caps)**.
 - **Fund flows:** No sourced ETF flow print — **price leadership only**.
-- **Book map:** Defensive/comms led the Eve tape while XLK/SMH lagged — fights the semis sleeve into Mon reopen.
+- **Book map:** Eve defensive/comms bid + SMH lag already fought the semis sleeve; Mon reopen extends that fight into MU/NVDA.
 
 | ETF | Sector | 1D % | ~5D % |
 |-----|--------|------|-------|
@@ -45,95 +57,99 @@ Last cash session **Thu Dec 24** early close (Yahoo dated closes).
 | Ticker | Fwd P/S | P/S min | P/S max | P/S band | Fwd P/E | P/E band | Gate |
 |--------|---------|---------|---------|----------|---------|----------|------|
 | SPCX | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| MU | 2.90 | 1.17 | 18.98 | Low | 3.95 | Low | No — size/bands |
+| MU | 2.90 | 1.17 | 18.98 | Low | 3.79 | Low | No — size/bands |
 | TSLA | 13.12 | 1.42 | 30.25 | Mid | 183.90 | High | No — Mid/High |
-| NVDA | 5.35 | pending | pending | pending | 9.83 | pending | No — bands pending |
+| NVDA | 5.35 | pending | pending | pending | 9.62 | pending | No — bands pending |
 
-Method: MU/TSLA/NVDA spots [StockAnalysis](https://stockanalysis.com/) 2026-12-25 (Dec 24 close); MU/TSLA ranges GuruFocus **trailing proxy**; NVDA range still pending (`valuation.md`).
+Method: MU/TSLA/NVDA spots [StockAnalysis](https://stockanalysis.com/) 2026-12-28 (live); MU/TSLA ranges GuruFocus **trailing proxy**; NVDA range still pending (`valuation.md`).
 
 ## Portfolio health (quant lens)
 
-- **Bands:** SPCX **44.7%** / MU **35.4%** both through hard single-name **25%**; top-3 SPCX/MU/TSLA ~**92%** (≫ soft **60%**); semis NVDA+MU ~**44%** (soft **35%**); high-beta TSLA+SPCX ~**56%** (soft **20%**). MV ≈ **$34,365**.
-- **Underwater vs cost:** MU **−2.9%** / TSLA **−1.5%** / NVDA **−14.5%**; SPCX **+9.7%**.
-- **Peer divergences (Thu):** **MU −1.41%** softer than **WDC −0.79%** / **SMH −0.67%** / **NVDA +0.72%**; SPCX flat vs ARKX/UFO (quiet co-move).
+- **Bands:** SPCX **45.6%** / MU **34.5%** both through hard single-name **25%**; top-3 SPCX/MU/TSLA ~**92%** (≫ soft **60%**); semis NVDA+MU ~**43%** (soft **35%**); high-beta TSLA+SPCX ~**57%** (soft **20%**). MV ≈ **$33,807**.
+- **Underwater vs cost:** MU **−6.9%** / TSLA **−2.8%** / NVDA **−16.3%**; SPCX **+10.2%**.
+- **Peer divergences (Mon session vs Dec 24):** **MU −4.1%** softer than **WDC −2.4%** / **SMH −1.5%** / **NVDA −2.1%**; SPCX mild green vs ARKX/UFO soft — material MU lag.
 - **Average-down gate:** **Fails** for all names (size/clusters; TSLA Mid/High; NVDA bands pending; SPCX n/a).
 
 ## Leading indicators (book map)
 
-- **NVDA / export:** Trump pledged to **sign** (not veto) — path clearer, but ink + China retaliation still open through **Jan 1** ([NBC](https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312); [ABC](https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009)).
-- **MU / memory:** HBM sold-out 2027 / Jan 1 pricing reset intact; NY Marcy HBM packaging buildout narrative; stock extended post-print lag into bill pledge ([Yahoo/Zacks](https://finance.yahoo.com/technology/articles/rising-hbm-demand-strengthen-microns-122700924.html); [FinanceFeeds](https://financefeeds.com/micron-mu-stock-760-friday-trump-will-sign-chip-bill-bull-860-bear-743/)).
-- **SPCX / Starship + AI:** Double-catch + unverified ~$250B Nvidia spend claim still the live theme; Eve quiet hold ([FinanceFeeds](https://financefeeds.com/spacex-spcx-stock-155-friday-nvidia-gain-holds-bull-250-bear-147/)).
-- **TSLA / Assisted Driving:** Germany/Swiss live; EU Commission publish still mid-January — no material holiday move.
+- **NVDA / export:** Law path clarified — **unsigned but effective Jan 1**; Blackwell China ban + tracking; China “resolute countermeasures” / rare-earth ban chatter still open ([CNBC](https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html); [Reuters/Investing](https://www.investing.com/news/politics-news/trump-says-he-will-let-exportcontrol-bill-become-law-without-his-signature-5104212); [AP explainer](https://apnews.com/article/trump-china-chips-ai-controls-46ae492ad0c609810f270a41f8b913cd)).
+- **MU / memory:** HBM sold-out 2027 intact; SK hynix HBM4E early-production headline is 2028-order risk more than 2027 share theft; Mon session lag + ex-div ([TECHi](https://www.techi.com/micron-hbm-sold-out-2027-sk-hynix-hbm4e-production/); [Benzinga](https://www.benzinga.com/markets/tech/26/12/64445297/why-is-micron-technology-stock-falling-monday-2)).
+- **SPCX / theme:** Double-catch digest; Chanos disclosed short / <$1T worth claim — valuation debate, not instrument-identity break ([Benzinga/FT](https://www.benzinga.com/markets/tech/26/12/64445266/we-are-short-spacex-legendary-short-seller-jim-chanos-says-elon-musks-1-75-trillion-rocket-giant-is-worth-nowhere-near-its-current-valuation); [Yahoo/Stifel](https://finance.yahoo.com/markets/stocks/articles/spacex-just-caught-entire-starship-182028954.html)).
+- **TSLA / Assisted Driving:** Taiwan supervised TAD road tests start today; EU Commission publish still mid-January; next earnings est. **Jan 27** ([Seoul Economic Daily](https://en.sedaily.com/world/2026/12/28/tesla-begins-self-driving-road-tests-in-taiwan-from-dec-28); [StockAnalysis](https://stockanalysis.com/stocks/tsla/statistics/)).
 
 ## What needs attention today
 
-- **Trump sign → law path** — pledge is the delta vs Wed veto chatter; Watch actual signature/guidance and China response into Mon reopen.
-- **Concentration Review** — SPCX/MU still through hard **25%**; semis/high-beta sleeves still far through soft bands with cash dark.
-- **MU lag vs memory/semi peers** continues into the holiday — Watch whether Mon re-couples or widens on retaliation headlines.
-- Quiet Hold on size: TSLA/SPCX holiday quiet does not clear bands or Mid/High Gate.
+- **Unsigned → law path** — veto overhang gone; Watch China rare-earth / tool-licensing response into **Jan 1**.
+- **Concentration Review** — SPCX/MU still through hard **25%**; semis/high-beta sleeves still far through soft bands.
+- **MU idiosyncratic lag** on reopen vs WDC/SMH — Watch whether retaliation headlines widen the gap.
+- **Cuba strike** — macro risk-off overnight; Hold policy on size unless geopolitics hits a named thesis kill.
+- Quiet Hold on size: TSLA Taiwan tests / SPCX Chanos tape do not clear bands or Gates.
 
 ## Position ratings (dual lens)
 
 | Ticker | Quant | Fundamental | Net | Note (≤12 words) |
 |--------|-------|-------------|-----|------------------|
-| SPCX | Review | Hold | Review | Hard size; catch digest quiet |
-| MU | Review | Watch | Review | Hard size; bill + peer lag |
-| TSLA | Watch | Hold | Watch | Holiday quiet; Mid/High Gate |
-| NVDA | Review | Review | Review | Sign pledge; ink still pending |
+| SPCX | Review | Hold | Review | Hard size; Chanos noise |
+| MU | Review | Watch | Review | Hard size; peer lag + law |
+| TSLA | Watch | Hold | Watch | Taiwan TAD; Mid/High Gate |
+| NVDA | Review | Review | Review | Jan 1 law; China response |
 
 ## Position notes (fundamental lens)
 
-### NVDA — veto risk down; signature still pending
-Christmas Eve pledge ends the “maybe veto” overhang, but the Act is not yet signed and China countermeasure language remains live — US/datacenter case intact; China optionality still event-risk through Jan 1 ([NBC](https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312); [Axios](https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia)).
+### NVDA — path clearer; retaliation still the risk
+Sunday’s “won’t sign / won’t veto” stance removes signature uncertainty and makes **Jan 1** effectiveness the base case; US/datacenter franchise intact, China optionality still binary on Beijing’s countermeasures ([CNBC](https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html); [AP](https://apnews.com/article/trump-china-chips-ai-controls-46ae492ad0c609810f270a41f8b913cd)).
 
-### MU — Low/Low evidence; size still blocks
-Fwd P/S/P/E still Low/Low after the Eve soft close — valuation evidence only; hard single-name + semis bands + export/retaliation Watch keep Gate closed ([StockAnalysis](https://stockanalysis.com/stocks/mu/statistics/); [FinanceFeeds](https://financefeeds.com/micron-mu-stock-760-friday-trump-will-sign-chip-bill-bull-860-bear-743/)).
+### MU — Low/Low evidence; size + lag block
+Fwd P/S/P/E still Low/Low on the reopen dip (ex-div today) — valuation evidence only; hard single-name + semis bands + export/retaliation Watch keep Gate closed ([StockAnalysis](https://stockanalysis.com/stocks/mu/statistics/); [Benzinga](https://www.benzinga.com/markets/tech/26/12/64445297/why-is-micron-technology-stock-falling-monday-2)).
 
-### SPCX / TSLA — quiet holiday
-SPCX held Wed’s catch/AI-spend bounce on thin Eve volume; $250B Nvidia claim still unverified. TSLA Assisted Driving status unchanged — Mid/High + high-beta sleeve keep Gate closed.
+### SPCX / TSLA — digest, not gate-clear
+SPCX holds the catch narrative while Chanos short is a valuation debate. TSLA’s Taiwan TAD start is incremental; Mid/High + high-beta sleeve keep Gate closed.
 
 ## Portfolio recommendation (book-level)
 
-**[Hold policy]** through **Christmas close + Mon reopen**, with **SPCX/MU/NVDA Review** on hard size and the still-unsigned export package. Why: Trump’s sign pledge clarifies path but does not clear breached bands or China-response risk, and average-down Gates still fail (see health + valuation). Falsifier: signed law with narrow China pause *and* owner trims into soft bands — otherwise stance stays Hold policy / Review. Sleeve tilt: none.
+**[Hold policy]** through **Jan 1 automatic law effectiveness + China-response Watch**, with **SPCX/MU/NVDA Review** on hard size and the semis tape. Why: the weekend path-clarification ends veto risk but does not clear breached bands, MU’s peer lag, or rare-earth retaliation risk (see health + KPI). Falsifier: narrow China pause with no rare-earth escalation *and* owner trims into soft bands — otherwise stance stays Hold policy / Review. Sleeve tilt: none.
 
 ## Ranked suggestions (max 3)
 
-1. **[Hold policy]** No size adds over the holiday dark or into Mon reopen while hard single-name and sleeve bands stay breached. Evidence: Portfolio health + Gate column. Confidence: **High**. Falsifier: owner confirms intentional overweight inside soft bands *and* MU/NVDA thesis prints clean without new kill-edge.
+1. **[Hold policy]** No size adds on the reopen while hard single-name and sleeve bands stay breached. Evidence: Portfolio health + Gate column. Confidence: **High**. Falsifier: owner confirms intentional overweight inside soft bands *and* MU/NVDA thesis prints clean without new kill-edge.
 
-2. **[Review]** SPCX/MU hard single-name breaches plus NVDA sign-pledge → law / China-response path before Mon reopen. Evidence: Portfolio health weights; NBC/ABC export package. Confidence: **High**. Falsifier: owner confirms intentional overweight *and* signature clarifies short/narrow China pause with no rare-earth escalation.
+2. **[Review]** SPCX/MU hard single-name breaches plus NVDA Jan 1 unsigned-law / China-response path. Evidence: Portfolio health weights; CNBC/AP export package. Confidence: **High**. Falsifier: owner confirms intentional overweight *and* Beijing response stays symbolic with no rare-earth/tool escalation.
 
-3. **[Watch]** Actual Trump signature/guidance on the Export Controls Modernization Act plus whether MU’s peer lag persists on Mon. Evidence: NBC pledge; Thu MU vs WDC/SMH. Confidence: **Med**. Falsifier: clear narrow Blackwell-only path *and* MU re-couples with memory peers without China retaliation headlines.
+3. **[Watch]** China rare-earth / equipment-licensing retaliation headlines and whether MU’s peer lag persists vs WDC/SMH. Evidence: AP/Reuters retaliation skim; Mon MU vs peers. Confidence: **Med**. Falsifier: calm China guidance *and* MU re-couples with memory peers without supply-chain scare.
 
 ## Explicit non-actions
 
-- Do not treat MU Low/Low, the Starship catch, the unverified $250B Nvidia claim, or Trump’s sign *pledge* (vs ink) as average-down clearance while hard size bands are breached.
-- Do not size-tilt semis/high-beta on a closed holiday session.
+- Do not treat MU Low/Low, the Starship catch, Chanos short, or Trump’s “won’t sign but won’t veto” stance as average-down clearance while hard size bands are breached.
+- Do not size-tilt semis/high-beta on Cuba geopolitics alone.
 
 ## Delta vs yesterday
 
-- **Trump pledged to sign** the export-controls bill (Christmas Eve) — veto overhang reduced; signature + China response still open.
-- **MU extended lag** on Thu (−1.4%) while NVDA mild green; valuation spots refreshed slightly cheaper on MU fwd P/S.
-- **US dark Fri**; Asia thin — Nikkei/Shanghai soft on chip-export caution; HK/Korea closed.
+- **Trump reversed Eve sign pledge** — will let Export Controls Modernization Act become law **without** signature (Jan 1); veto overhang gone.
+- **US reopen:** MU hard red with peer lag; NVDA/TSLA soft; SPCX mild green; Asia chip soft (HSI/Kospi).
+- **Cuba strike** overnight risk-off; VIX rebound vs Eve; valuation spots MU fwd P/E slightly cheaper.
 
 ## Open questions for next run
 
-1. Has Trump actually signed the Export Controls Modernization Act, and does accompanying guidance change NVDA/MU China scope?
-2. Does MU re-couple with WDC/SMH on Mon reopen, or does the lag widen with a retaliation/rare-earth headline?
+1. Does Beijing announce a concrete rare-earth or tool-licensing measure before/at **Jan 1**, or stay at rhetoric?
+2. Does MU re-couple with WDC/SMH after today’s lag, or does the gap widen on retaliation headlines?
 3. Any confirmation (or denial) of the reported SpaceX ~$250B 2027 Nvidia chip spend beyond the single-source NYT account?
 
 ## Sources
 
-- [Nasdaq — holiday schedule](https://www.nasdaq.com/market-activity/stock-market-holiday-schedule)
-- [NYSE — holidays & trading hours](https://www.nyse.com/trade/hours-calendars)
+- [AP — US futures / Cuba strikes](https://apnews.com/article/stocks-markets-ai-trump-oil-a810c9f2147ee8a8e9b1cfc45771f3fe)
+- [MarketVeo — futures / indices](https://www.marketveo.com/)
 - [Yahoo — markets / sectors / holdings](https://finance.yahoo.com/)
-- [AP — Asia Fri / Christmas close](https://apnews.com/article/stocks-markets-trade-japan-china-christmas-trump-479c58d8cc02b7e8fdba1d3caa8e09d1)
-- [CoinLive — Nikkei Fri / Asia holidays](https://www.coinlive.com/en/news-flash/1185558)
-- [NBC — Trump will sign export bill](https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312)
-- [ABC — Trump sign pledge Christmas Eve](https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009)
-- [Axios — Trump chip export sign](https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia)
-- [CBS — Trump will sign export controls](https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/)
-- [FinanceFeeds — MU / Trump sign](https://financefeeds.com/micron-mu-stock-760-friday-trump-will-sign-chip-bill-bull-860-bear-743/)
-- [FinanceFeeds — SPCX Eve hold](https://financefeeds.com/spacex-spcx-stock-155-friday-nvidia-gain-holds-bull-250-bear-147/)
-- [Yahoo/Zacks — MU HBM demand](https://finance.yahoo.com/technology/articles/rising-hbm-demand-strengthen-microns-122700924.html)
+- [Nikkei Indexes — Dec 28](https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12282026&idx=nk225)
+- [CNBC — Trump won’t sign; law without signature](https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html)
+- [AP — chip bill becomes law without signature](https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d)
+- [NBC — Trump reversal on export bill](https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142)
+- [ABC — won’t sign but allow law](https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507)
+- [Reuters/Investing — China countermeasures](https://www.investing.com/news/politics-news/trump-says-he-will-let-exportcontrol-bill-become-law-without-his-signature-5104212)
+- [AP — chip curbs impact explainer](https://apnews.com/article/trump-china-chips-ai-controls-46ae492ad0c609810f270a41f8b913cd)
+- [Benzinga — MU Monday fall](https://www.benzinga.com/markets/tech/26/12/64445297/why-is-micron-technology-stock-falling-monday-2)
+- [TECHi — MU HBM sold out / SK hynix HBM4E](https://www.techi.com/micron-hbm-sold-out-2027-sk-hynix-hbm4e-production/)
+- [Benzinga — Chanos short SPCX](https://www.benzinga.com/markets/tech/26/12/64445266/we-are-short-spacex-legendary-short-seller-jim-chanos-says-elon-musks-1-75-trillion-rocket-giant-is-worth-nowhere-near-its-current-valuation)
+- [Yahoo — Stifel SPCX / Starship catch](https://finance.yahoo.com/markets/stocks/articles/spacex-just-caught-entire-starship-182028954.html)
+- [Seoul Economic Daily — TSLA Taiwan TAD tests](https://en.sedaily.com/world/2026/12/28/tesla-begins-self-driving-road-tests-in-taiwan-from-dec-28)
 - [Freddie Mac — PMMS (Dec 17)](https://www.freddiemac.com/pmms)
 - [StockAnalysis — MU / NVDA / TSLA statistics](https://stockanalysis.com/)
